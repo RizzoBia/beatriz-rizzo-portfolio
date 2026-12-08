@@ -25,8 +25,10 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Subtle Architectural Grid Background -->
-    <div class="bg-grid" aria-hidden="true"></div>
+    <!-- Background Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
 
     <!-- Header / Navbar -->
     <header class="header" id="header">
@@ -95,29 +97,27 @@
                     </div>
                 </div>
                 <div class="hero-image-wrapper">
-                    <div class="hero-profile-card">
-                        <div class="hero-profile-topbar">
-                            <div class="window-dots">
-                                <span></span><span></span><span></span>
-                            </div>
-                            <span class="window-label">beatriz.rizzo — fullstack</span>
+                    <div class="hero-tech-composition">
+                        <svg class="tech-connections" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="74" y1="74" x2="250" y2="250" stroke="rgba(236, 72, 153, 0.45)" stroke-width="1" stroke-dasharray="4" />
+                            <line x1="426" y1="99" x2="250" y2="250" stroke="rgba(16, 185, 129, 0.45)" stroke-width="1" stroke-dasharray="4" />
+                            <line x1="49" y1="376" x2="250" y2="250" stroke="rgba(106, 13, 173, 0.55)" stroke-width="1" stroke-dasharray="4" />
+                            <line x1="401" y1="401" x2="250" y2="250" stroke="rgba(236, 72, 153, 0.45)" stroke-width="1" stroke-dasharray="4" />
+                            <line x1="501" y1="274" x2="250" y2="250" stroke="rgba(16, 185, 129, 0.45)" stroke-width="1" stroke-dasharray="4" />
+                            <line x1="-1" y1="274" x2="250" y2="250" stroke="rgba(13, 59, 102, 0.75)" stroke-width="1" stroke-dasharray="4" />
+                        </svg>
+
+                        <div class="hero-blob">
+                            <img id="avatar-img" src="assets/img/avatar.png" alt="Beatriz Rizzo - Desenvolvedora Full Stack">
                         </div>
-                        <div class="hero-photo-frame">
-                            <img id="avatar-img" src="assets/img/avatar.jpeg" alt="Beatriz Tomei Rizzo - Desenvolvedora Full Stack" onerror="this.src='assets/img/avatar.png'">
-                        </div>
-                        <div class="hero-profile-meta">
-                            <div class="meta-row">
-                                <span class="meta-key">location</span>
-                                <span class="meta-val">São Paulo, BR (UTC-3)</span>
-                            </div>
-                            <div class="meta-row">
-                                <span class="meta-key">focus</span>
-                                <span class="meta-val">Web Apps • APIs • Data/BI</span>
-                            </div>
-                            <div class="meta-row">
-                                <span class="meta-key">status</span>
-                                <span class="meta-val meta-val-online"><span class="status-dot"></span> Open to projects</span>
-                            </div>
+
+                        <div class="tech-nodes-container">
+                            <div class="tech-node node-1" aria-label="React & TypeScript" title="React & TypeScript"><i class="fab fa-react"></i></div>
+                            <div class="tech-node node-2" aria-label="Go (Golang)" title="Go (Golang)"><span style="font-weight:800; font-size:13px;">GO</span></div>
+                            <div class="tech-node node-3" aria-label="C# .NET" title="C# / .NET Core"><span style="font-weight:bold; font-size:14px;">C#</span></div>
+                            <div class="tech-node node-4" aria-label="TypeScript & Deno" title="TypeScript / Vite / Deno"><span style="font-weight:800; font-size:13px;">TS</span></div>
+                            <div class="tech-node node-5" aria-label="Python & FastAPI" title="Python & FastAPI"><i class="fab fa-python"></i></div>
+                            <div class="tech-node node-6" aria-label="PostgreSQL & Supabase" title="PostgreSQL & Supabase"><i class="fa-solid fa-database"></i></div>
                         </div>
                     </div>
                 </div>
