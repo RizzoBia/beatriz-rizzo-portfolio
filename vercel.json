@@ -2,10 +2,12 @@
   "rewrites": [
     { "source": "/briefing", "destination": "/briefing-destaque-turismo.html" },
     { "source": "/destaque-turismo", "destination": "/briefing-destaque-turismo.html" },
-    { "source": "/simpliss/:match*", "destination": "https://dedo-duro-portfolio.vercel.app/simpliss/:match*" },
-    { "source": "/simpliss", "destination": "https://dedo-duro-portfolio.vercel.app/simpliss" },
-    { "source": "/health/:match*", "destination": "https://dedo-duro-portfolio.vercel.app/health/:match*" },
-    { "source": "/health", "destination": "https://dedo-duro-portfolio.vercel.app/health" },
-    { "source": "/assets/:match*", "destination": "https://dedo-duro-portfolio.vercel.app/assets/:match*" }
+    { "source": "/civictax/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/civictax/:match*" },
+    { "source": "/civictax", "destination": "https://portfolio-demos-sandy.vercel.app/civictax" },
+    { "source": "/simpliss/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/simpliss/:match*" },
+    { "source": "/simpliss", "destination": "https://portfolio-demos-sandy.vercel.app/simpliss" },
+    { "source": "/health/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/health/:match*" },
+    { "source": "/health", "destination": "https://portfolio-demos-sandy.vercel.app/health" },
+    { "source": "/assets/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/assets/:match*" }
   ]
 }

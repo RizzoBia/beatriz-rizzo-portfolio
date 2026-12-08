@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beatriz Tomei Rizzo - Resume</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #0f172a; /* Slate 900 */
+      --secondary-color: #475569; /* Slate 600 */
+      --accent-color: #2563eb; /* Blue 600 */
+      --text-color: #334155; /* Slate 700 */
+      --border-color: #e2e8f0; /* Slate 200 */
+      --sidebar-bg: #f8fafc; /* Slate 50 */
+      --badge-bg: #f1f5f9; /* Slate 100 */
+      --badge-text: #334155; /* Slate 700 */
+
+      --spacing-sm: 6px;
+      --spacing-md: 11px;
+      --spacing-lg: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #cbd5e1;
+      color: var(--text-color);
+      line-height: 1.4;
+      -webkit-font-smoothing: antialiased;
+      padding: 30px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Floating Editor Banner */
+    .edit-banner {
+      background-color: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      color: #166534;
+      padding: 12px 20px;
+      width: 210mm;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+
+    .edit-banner button {
+      background-color: #166534;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 12.5px;
+      transition: background-color 0.2s;
+    }
+
+    .edit-banner button:hover {
+      background-color: #14532d;
+    }
+
+    .resume-pages-container {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      outline: none;
+    }
+
+    /* Page Setup */
+    .page {
+      background-color: #ffffff;
+      width: 210mm;
+      height: 297mm;
+      padding: 13mm 14mm;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      border-radius: 4px;
+      position: relative;
+      box-sizing: border-box;
+      display: grid;
+      grid-template-columns: 205px 1fr;
+      gap: 22px;
+      overflow: hidden;
+    }
+
+    /* Left Sidebar */
+    .sidebar {
+      border-right: 1px solid var(--border-color);
+      padding-right: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-lg);
+    }
+
+    /* Right Column */
+    .main-content {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-lg);
+    }
+
+    /* Header spans both columns on Page 1 */
+    header {
+      grid-column: 1 / -1;
+      border-bottom: 2px solid var(--primary-color);
+      padding-bottom: var(--spacing-md);
+      margin-bottom: 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .header-left h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary-color);
+      letter-spacing: -0.5px;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .header-left .subtitle {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--accent-color);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-top: 4px;
+    }
+
+    .header-left .sub-headline {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--secondary-color);
+      letter-spacing: 0.5px;
+      margin-top: 3px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11.5px;
+      color: var(--secondary-color);
+      align-items: flex-end;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .contact-item svg {
+      width: 13px;
+      height: 13px;
+      fill: var(--secondary-color);
+    }
+
+    .contact-info a {
+      color: var(--secondary-color);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .contact-info a:hover {
+      color: var(--accent-color);
+    }
+
+    /* Section Styling */
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-color);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1.5px solid var(--primary-color);
+      padding-bottom: 3px;
+      margin-bottom: var(--spacing-md);
+    }
+
+    .sidebar .section-title {
+      border-bottom: 1.5px solid var(--border-color);
+      padding-bottom: 3px;
+      margin-bottom: var(--spacing-md);
+    }
+
+    /* Profile text */
+    .profile-text {
+      font-size: 11.8px;
+      color: var(--text-color);
+      text-align: justify;
+      line-height: 1.5;
+    }
+
+    /* Experience */
+    .experience-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .experience-item {
+      margin-bottom: 2px;
+    }
+
+    .experience-header {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      margin-bottom: 5px;
+    }
+
+    .role-company {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .role-company span {
+      font-weight: 600;
+      color: var(--accent-color);
+    }
+
+    .date-location {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--secondary-color);
+      text-align: left;
+    }
+
+    .experience-bullets {
+      list-style-type: none;
+    }
+
+    .experience-bullets li {
+      font-size: 11.5px;
+      position: relative;
+      padding-left: 12px;
+      margin-bottom: 4.5px;
+      color: var(--text-color);
+      text-align: justify;
+      line-height: 1.45;
+    }
+
+    .experience-bullets li::before {
+      content: "•";
+      color: var(--accent-color);
+      font-size: 10px;
+      position: absolute;
+      left: 0;
+      top: 0px;
+    }
+
+    .experience-bullets li strong {
+      color: var(--primary-color);
+    }
+
+    /* Project styling */
+    .project-item {
+      margin-bottom: 4px;
+    }
+
+    .project-header {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      margin-bottom: 5px;
+    }
+
+    .project-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .project-tech {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-color);
+    }
+
+    .project-desc {
+      font-size: 11.5px;
+      color: var(--text-color);
+      margin-bottom: 5px;
+      text-align: justify;
+      line-height: 1.45;
+    }
+
+    .project-bullets {
+      list-style-type: none;
+    }
+
+    .project-bullets li {
+      font-size: 11.5px;
+      position: relative;
+      padding-left: 12px;
+      margin-bottom: 3.5px;
+      color: var(--text-color);
+      line-height: 1.4;
+    }
+
+    .project-bullets li::before {
+      content: "•";
+      color: var(--accent-color);
+      font-size: 10px;
+      position: absolute;
+      left: 0;
+      top: 0px;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 6px;
+    }
+
+    .education-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary-color);
+      line-height: 1.3;
+    }
+
+    .education-subtitle {
+      font-size: 11.5px;
+      color: var(--secondary-color);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .education-date {
+      font-size: 10.5px;
+      color: var(--secondary-color);
+      margin-top: 2px;
+    }
+
+    /* Certifications */
+    .cert-list {
+      list-style-type: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .cert-list li {
+      font-size: 11.2px;
+      position: relative;
+      padding-left: 11px;
+      line-height: 1.35;
+    }
+
+    .cert-list li::before {
+      content: "•";
+      color: var(--accent-color);
+      font-size: 9px;
+      position: absolute;
+      left: 0;
+      top: 1px;
+    }
+
+    /* Skills block */
+    .skills-category {
+      margin-bottom: 11px;
+    }
+
+    .skills-category-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .skills-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .skill-tag {
+      font-size: 10px;
+      background-color: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 2.5px 6px;
+      border-radius: 4px;
+      font-weight: 500;
+      border: 1px solid var(--border-color);
+    }
+
+    /* Languages */
+    .languages-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .language-item {
+      font-size: 11.5px;
+    }
+
+    .language-item strong {
+      color: var(--primary-color);
+      font-weight: 600;
+    }
+
+    .language-item span {
+      color: var(--secondary-color);
+    }
+
+    /* Print Optimization styles */
+    @media print {
+      body {
+        background-color: transparent;
+        padding: 0;
+        margin: 0;
+        display: block;
+      }
+
+      .edit-banner {
+        display: none !important;
+      }
+
+      .resume-pages-container {
+        gap: 0;
+      }
+
+      .page {
+        box-shadow: none;
+        border-radius: 0;
+        margin: 0;
+        width: 210mm;
+        height: 297mm;
+        page-break-after: always;
+        page-break-inside: avoid;
+      }
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating Editor Banner -->
+  <div class="edit-banner">
+    <span>💡 <strong>Edit Mode Active:</strong> Feel free to adjust any text and then save as PDF!</span>
+    <button onclick="window.print()">Save as PDF (Ctrl + P)</button>
+  </div>
+
+  <div class="resume-pages-container" contenteditable="true" spellcheck="false">
+
+    <!-- PAGE 1 -->
+    <div class="page" id="page-1">
+      <!-- Header spans both columns -->
+      <header>
+        <div class="header-left">
+          <h1>Beatriz Tomei Rizzo</h1>
+          <div class="subtitle">Full Stack Developer</div>
+          <div class="sub-headline">React • TypeScript • Go • C#/.NET • Python • PostgreSQL</div>
+        </div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span>São João da Boa Vista, SP, Brazil</span>
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+          </div>
+          <div class="contact-item">
+            <a href="mailto:beatriztrizzo@gmail.com">beatriztrizzo@gmail.com</a>
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </div>
+          <div class="contact-item">
+            <span>+55 (19) 99690-0426</span>
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+            </svg>
+          </div>
+          <div class="contact-item">
+            <a href="https://www.linkedin.com/in/beatriz-tomei-rizzo/"
+              target="_blank">LinkedIn</a>
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </div>
+
+          <div class="contact-item">
+            <a href="https://beatriz-rizzo.vercel.app/" target="_blank">beatriz-rizzo.vercel.app</a>
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.4z"/></svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- Sidebar Page 1 -->
+      <div class="sidebar">
+        <!-- Skills -->
+        <div>
+          <div class="section-title">Skills</div>
+
+          <div class="skills-category">
+            <div class="skills-category-title">Front-end</div>
+            <div class="skills-tags">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Vite</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">HTML5 / CSS3</span>
+              <span class="skill-tag">Tailwind CSS</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">jQuery</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <div class="skills-category-title">Back-end & APIs</div>
+            <div class="skills-tags">
+              <span class="skill-tag">Go (Golang)</span>
+              <span class="skill-tag">C# / .NET Core</span>
+              <span class="skill-tag">ASP.NET Core (MVC/Web Forms)</span>
+              <span class="skill-tag">Deno</span>
+              <span class="skill-tag">Python / FastAPI</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <div class="skills-category-title">Databases & BaaS</div>
+            <div class="skills-tags">
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">Supabase</span>
+              <span class="skill-tag">SQL Server</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">MongoDB</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <div class="skills-category-title">Marketplaces & Tax</div>
+            <div class="skills-tags">
+              <span class="skill-tag">Mercado Livre / TikTok / Amazon</span>
+              <span class="skill-tag">Orders & Billing</span>
+              <span class="skill-tag">Pricing & Tax Compliance</span>
+              <span class="skill-tag">E-Invoicing (NFSe)</span>
+              <span class="skill-tag">Financial Reconciliation</span>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <div class="skills-category-title">BI, Data & DevOps</div>
+            <div class="skills-tags">
+              <span class="skill-tag">Power BI (DAX / Power Query)</span>
+              <span class="skill-tag">Git & GitHub</span>
+              <span class="skill-tag">Kanban</span>
+              <span class="skill-tag">Automation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div>
+          <div class="section-title">Languages</div>
+          <div class="languages-list">
+            <div class="language-item"><strong>Portuguese</strong> <span>– Native</span></div>
+            <div class="language-item"><strong>English</strong> <span>– Advanced</span></div>
+            <div class="language-item"><strong>Spanish</strong> <span>– Intermediate</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Column Page 1 -->
+      <div class="main-content">
+        <!-- Professional Summary -->
+        <section>
+          <div class="section-title">Professional Summary</div>
+          <p class="profile-text">
+            Full Stack Developer experienced in building and evolving web applications, multi-channel marketplace management platforms, and corporate/municipal tax systems (NFSe). Hands-on experience with React, TypeScript, Go, Vite, C# (.NET Core / ASP.NET Core), Python, Deno, PostgreSQL, Supabase, and SQL Server, developing integrations with Mercado Livre, TikTok, and Amazon, as well as solutions for order management, billing, pricing, tax compliance workflows, and financial and operational data reconciliation with a strong focus on automation, performance, and security.
+          </p>
+        </section>
+
+        <!-- Work Experience Page 1 -->
+        <section>
+          <div class="section-title">Work Experience</div>
+          <div class="experience-list">
+
+            <!-- Alcavie Systems -->
+            <div class="experience-item">
+              <div class="experience-header">
+                <div class="role-company">Full Stack Developer <span>| Alcavie Systems</span></div>
+                <div class="date-location">09/2026 – Present • São João da Boa Vista, SP, Brazil</div>
+              </div>
+              <ul class="experience-bullets">
+                <li>Work as a Junior Developer building and evolving marketplace management systems, integrating external APIs, data pipelines, and business rules.</li>
+                <li>Work with <strong>React, TypeScript, Go, Vite, PostgreSQL, Supabase, and Deno</strong>, developing features and integrations with <strong>Mercado Livre, TikTok, and Amazon</strong>, as well as solutions for order management, billing, pricing, and tax processes.</li>
+                <li>Perform financial and operational data analysis and reconciliation, focusing on automation, system performance, security, and data reliability.</li>
+              </ul>
+            </div>
+
+            <!-- Grupo Sandrini -->
+            <div class="experience-item">
+              <div class="experience-header">
+                <div class="role-company">Data Analyst & Full Stack Developer <span>| Grupo Sandrini</span></div>
+                <div class="date-location">02/2026 – 09/2026 (8 months) • São João da Boa Vista, SP, Brazil</div>
+              </div>
+              <ul class="experience-bullets">
+                <li>Developed and evolved web systems tailored for marketplace management, integrating APIs, data models, and complex business rules.</li>
+                <li>Built features and integrations with <strong>Mercado Livre, TikTok, and Amazon</strong> (order management, billing, pricing, and tax compliance workflows) using <strong>React, TypeScript, Go, Python (FastAPI), Vite, PostgreSQL, Supabase, and Deno</strong>.</li>
+                <li>Conducted financial and operational data analysis and reconciliation, driving automation, performance, security, and information reliability.</li>
+              </ul>
+            </div>
+
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="page" id="page-2">
+      <!-- Sidebar Page 2 -->
+      <div class="sidebar">
+        <!-- Education -->
+        <div>
+          <div class="section-title">Education</div>
+          <div class="education-item">
+            <div class="education-title">B.S. in Systems Analysis and Development</div>
+            <div class="education-subtitle">Universidade Anhembi Morumbi</div>
+            <div class="education-date">02/2024 – 07/2026 • São Paulo, SP, Brazil (Remote)</div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div>
+          <div class="section-title">Certifications & Courses</div>
+          <ul class="cert-list">
+            <li>Prompt Engineering for Software Eng. – USP ESALQ (2026)</li>
+            <li>Introduction to Machine Learning with Python – USP ESALQ (2026)</li>
+            <li>Python AI Backend Developer – DIO / Vivo</li>
+            <li>Bootcamp 2024: AWS Track – DIO / Santander</li>
+            <li>AWS Academy Cloud Foundation – AWS</li>
+            <li>Data Analyst in Power BI – DataCamp</li>
+          </ul>
+        </div>
+
+        <!-- Methodologies & Practices -->
+        <div>
+          <div class="section-title">Methodologies & Practices</div>
+          <div class="skills-tags">
+            <span class="skill-tag">Scrum</span>
+            <span class="skill-tag">Kanban</span>
+            <span class="skill-tag">Agile Methodologies</span>
+            <span class="skill-tag">Clean Code</span>
+            <span class="skill-tag">CI/CD</span>
+          </div>
+        </div>
+
+        <!-- Additional Technologies -->
+        <div>
+          <div class="section-title">Additional Technologies</div>
+          <div class="skills-tags">
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">jQuery</span>
+            <span class="skill-tag">DAX</span>
+            <span class="skill-tag">Power Query</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Column Page 2 -->
+      <div class="main-content">
+
+        <!-- Remaining Work Experience (Continued from Page 1) -->
+        <section>
+          <div class="section-title">Work Experience (Continued)</div>
+          <div class="experience-list">
+
+            <!-- Simpliss -->
+            <div class="experience-item">
+              <div class="experience-header">
+                <div class="role-company">Full Stack Developer <span>| Simpliss Sistemas de Informação</span></div>
+                <div class="date-location">01/2025 – 02/2026 (1 year, 2 months) • São João da Boa Vista, SP, Brazil</div>
+              </div>
+              <ul class="experience-bullets">
+                <li>Developed and maintained enterprise web systems using <strong>C#, .NET Core, ASP.NET Core (MVC/Web Forms), SQL Server, PostgreSQL, JavaScript, and Bootstrap</strong>, working on municipal tax management and electronic invoicing systems (<strong>NFSe – SIMPLISS standard</strong>).</li>
+                <li>Provided technical support and ticket resolution (incidents, service requests, and enhancements), implemented improvements in legacy systems, refactored code, analyzed performance, resolved bugs, and managed backlog workflows with <strong>Kanban</strong>.</li>
+                <li>Led the end-to-end development, maintenance, and administration of the company's <strong>Power BI</strong> infrastructure: data modeling (Power Query, DAX), multi-source integration, strategic dashboard creation, automated dataset refreshes, and governance of workspaces and permissions.</li>
+              </ul>
+            </div>
+
+            <!-- HubControl -->
+            <div class="experience-item">
+              <div class="experience-header">
+                <div class="role-company">Web Developer <span>| HubControl</span></div>
+                <div class="date-location">09/2024 – 12/2024 (4 months) • São João da Boa Vista, SP, Brazil (Remote)</div>
+              </div>
+              <ul class="experience-bullets">
+                <li>Built web features with <strong>PHP, HTML, CSS, and JavaScript</strong> and implemented responsive layouts using <strong>Bootstrap and jQuery</strong>.</li>
+                <li>Managed and maintained data across relational and non-relational databases (<strong>MySQL and MongoDB</strong>).</li>
+              </ul>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section>
+          <div class="section-title">Featured Projects</div>
+
+          <div class="project-item" style="margin-bottom: 12px;">
+            <div class="project-header">
+              <div class="project-title">DEDO DURO 2.0 – Full Stack Marketplace & Sellout Platform <span style="color: var(--accent-color); font-weight: 600;">| Grupo Sandrini & Alcavie</span></div>
+              <div class="project-tech">React • TypeScript • Go • Python • FastAPI • PostgreSQL • Supabase • ETL</div>
+            </div>
+            <p class="project-desc">
+              Full Stack web and commercial intelligence platform developed for <strong>Grupo Sandrini</strong>'s multi-channel operations, responsible for API integrations, order management, pricing, billing, and sales, inventory, and replenishment reconciliation across marketplaces such as Mercado Livre, Amazon, TikTok, Shopee, and Magalu.
+            </p>
+            <ul class="project-bullets">
+              <li>Automated consolidation and reconciliation of over <strong>100,000 historical records</strong> across sales, billing, and inventory.</li>
+              <li>Standardized and integrated management of over <strong>15,000 SKUs/products</strong> with business rules and tax workflows.</li>
+              <li>Interactive web dashboard in React/TypeScript integrated with PostgreSQL/Supabase databases for real-time decision-making.</li>
+            </ul>
+          </div>
+
+          <div class="project-item">
+            <div class="project-header">
+              <div class="project-title">Municipal Tax Systems (NFSe) & Corporate BI Infrastructure <span style="color: var(--accent-color); font-weight: 600;">| Simpliss Sistemas de Informação</span></div>
+              <div class="project-tech">C# • .NET Core • ASP.NET Core (MVC/Web Forms) • SQL Server • PostgreSQL • Power BI • DAX</div>
+            </div>
+            <p class="project-desc">
+              Evolution and maintenance of municipal tax management web systems (<strong>SIMPLISS standard NFSe</strong>) at <strong>Simpliss</strong>, combined with full architecture and governance of the corporate Power BI environment integrated with SQL Server and PostgreSQL databases.
+            </p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+  </div>
+</body>
+
+</html>
+

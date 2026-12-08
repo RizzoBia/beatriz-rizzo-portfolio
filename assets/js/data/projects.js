@@ -1,106 +1,208 @@
 export const PROJECTS_DATA = {
     p1: {
         id: "p1",
-        title: "Sistema Dedo Duro – Plataforma Full Stack de Marketplaces & Estoque",
-        category: "Desenvolvimento Full Stack / SaaS & Dados",
+        title: "Dedo Duro – Plataforma Full Stack de Marketplaces & Estoque",
+        category: "Full Stack / SaaS & Integrações",
         filterCategories: ["fullstack", "backend", "frontend", "data"],
         image: "assets/img/project1.png",
         fallbackImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop",
-        resume: "Plataforma web Full Stack para gestão de marketplaces, conciliação automática de estoque, pedidos e sell-out com React, APIs REST, pipelines de dados, PostgreSQL e Supabase.",
-        overview: "O Sistema Dedo Duro é uma aplicação Full Stack completa voltada à gestão de operações em marketplaces (Mercado Livre, Amazon, Shopee, Magalu), integrando front-end reativo em React, APIs de sincronização, pipelines de tratamento de dados (ETL/Pandas), banco de dados PostgreSQL/Supabase e conciliação automatizada de estoque, pedidos e faturamento.",
-        context: "Operações de e-commerce multicanal com alto volume de pedidos, necessidade de controle de estoque em tempo real, precificação e conciliação operacional e financeira.",
-        problem: "Informações descentralizadas em formatos distintos entre múltiplos marketplaces, planilhas e ERPs dificultavam a gestão de pedidos, conciliação financeira/estoque e análise de sell-out.",
-        solution: "Desenvolvimento de uma aplicação Full Stack com interface em React, APIs REST e pipelines de ingestão/tratamento em camadas (Staging, Silver e Gold), persistência em PostgreSQL/Supabase e rotinas automatizadas de conciliação.",
-        role: "Desenvolvimento Full Stack ponta a ponta: construção da interface em React, criação de endpoints e serviços back-end, integração com APIs de marketplaces, pipelines de tratamento/deduplicação em Python (Pandas) e modelagem no PostgreSQL/Supabase.",
+        resume: "Plataforma web Full Stack para gestão multicanal de marketplaces, conciliação automática de estoque, pedidos e sell-out com React, TypeScript, Go, FastAPI, PostgreSQL e Supabase.",
+        overview: "Aplicação Full Stack completa voltada à gestão de operações em marketplaces (Mercado Livre, Amazon, TikTok, Shopee e Magalu), unindo painel executivo em React/TypeScript, APIs de sincronização, pipelines de dados (ETL), PostgreSQL/Supabase e conciliação automatizada de estoque, pedidos e faturamento.",
+        context: "Operações de e-commerce multicanal com alto volume de pedidos, exigindo visibilidade em tempo real de estoque, cobertura, reposição e conciliação financeira.",
+        problem: "Dados fragmentados entre múltiplos marketplaces, planilhas e ERP dificultavam o acompanhamento de rupturas, sell-out e auditoria de pedidos de fornecedores.",
+        solution: "Construção de uma plataforma Full Stack com dashboard executivo em React + TypeScript, APIs REST em Go e Python (FastAPI), pipelines ETL em camadas (Staging, Silver e Gold) e persistência em PostgreSQL/Supabase.",
+        role: "Desenvolvimento Full Stack ponta a ponta: interfaces reativas em React/TypeScript, serviços back-end em Go/FastAPI, integrações com marketplaces, pipelines ETL e modelagem no PostgreSQL/Supabase.",
         architecture: [
-            "Integrações de Marketplaces & Planilhas",
-            "Serviços Back-end, APIs REST & Ingestão (ETL)",
+            "APIs de Marketplaces & ERP",
+            "Serviços Back-end (Go / FastAPI) & Ingestão ETL",
             "Tratamento, Regras de Negócio & Conciliação (Staging / Silver / Gold)",
-            "Banco de Dados (PostgreSQL / Supabase)",
-            "Aplicação Web Front-end (React) & Dashboards"
+            "PostgreSQL & Supabase",
+            "Dashboard Web Interativo (React + TypeScript)"
         ],
         dataFlow: [],
-        tech: ["React", "TypeScript", "Python", "FastAPI", "Pandas", "PostgreSQL", "Supabase", "Power BI"],
-        challenges: "Garantir alta performance, segurança e confiabilidade na sincronização de mais de 15.000 SKUs e 100.000 registros históricos respeitando os limites de requisição das APIs externas.",
+        tech: ["React", "TypeScript", "Go", "Python", "FastAPI", "PostgreSQL", "Supabase", "ETL"],
+        challenges: "Garantir alta performance e confiabilidade na consolidação de mais de 15.000 SKUs e 100.000 registros históricos respeitando limites de requisição das APIs externas.",
         decisions: [
-            "Arquitetura desacoplada entre o Front-end em React e as APIs de processamento e integração.",
+            "Arquitetura desacoplada entre o Front-end em React e os serviços de processamento e sincronização.",
             "Uso de PostgreSQL e Supabase para garantir integridade transacional, segurança e consultas rápidas em tempo real."
         ],
         results: [
-            "Consolidação e sincronização de mais de 100.000 registros operacionais e históricos.",
-            "Padronização e gestão automatizada de mais de 15.000 SKUs integrados.",
-            "Automação do controle de estoque, sell-out e reposição multicanal."
+            "Consolidação e conciliação automatizada de mais de 100.000 registros históricos de vendas, faturamento e estoques.",
+            "Padronização e gestão integrada de mais de 15.000 SKUs com regras comerciais e fiscais.",
+            "Automação do controle de cobertura, sell-out, alertas de ruptura e reposição multicanal."
         ],
-        learnings: "Evolução na arquitetura de sistemas Full Stack voltados a marketplaces, tratando concorrência, integração de APIs complexas e experiência de usuário fluida.",
+        learnings: "Aprofundamento em arquiteturas orientadas a dados para e-commerce, integrações resilientes de APIs e UX focada em tomada de decisão rápida.",
         screenshots: [],
-        demoUrl: "https://dedo-duro-portfolio.vercel.app",
+        demoUrl: "https://portfolio-demos-sandy.vercel.app",
         repoUrl: "",
         isPrivate: false,
-        confidentialityNotice: ""
+        confidentialityNotice: "Demonstração interativa com catálogo, lojas e métricas 100% fictícios para preservação de confidencialidade."
     },
     p2: {
         id: "p2",
-        title: "Simpliss – Sistemas Web, NFSe & Ecossistema Analítico",
+        title: "CivicTax BI – Plataforma Tributária (NFSe) & Inteligência Fiscal",
         category: "Full Stack (.NET / C#) & Governança BI",
-        filterCategories: ["fullstack", "backend"],
+        filterCategories: ["fullstack", "backend", "data"],
         image: "assets/img/project2.png",
         fallbackImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop",
-        resume: "Desenvolvimento e evolução de sistemas web em C#, .NET Core, ASP.NET Core (MVC/Web Forms), SQL Server e PostgreSQL para gestão tributária (NFSe), integrado à infraestrutura corporativa de Power BI.",
-        overview: "Atuação Full Stack no desenvolvimento, manutenção e refatoração de sistemas web corporativos e de gestão tributária municipal (padrão SIMPLISS de NFSe), aliada à administração completa da infraestrutura de Power BI e automação de indicadores estratégicos.",
-        context: "Sistemas críticos de gestão tributária municipal (NFSe) e plataformas internas que exigem alta disponibilidade, segurança e performance.",
-        problem: "Necessidade de evoluir sistemas legados e modernos em .NET, resolver incidentes complexos sem indisponibilidade e estruturar uma governança centralizada de indicadores gerenciais e operacionais.",
-        solution: "Manutenção evolutiva e refatoração de aplicações em C#, .NET Core, ASP.NET Core (MVC/Web Forms), JavaScript e Bootstrap conectadas a SQL Server e PostgreSQL, além da estruturação completa de workspaces, automação de datasets e relatórios interativos no Power BI.",
-        role: "Desenvolvimento Full Stack (C#/.NET, JS, Bootstrap, SQL Server, PostgreSQL), suporte técnico N2/N3, refatoração de código legado, gestão de backlog Kanban e administração integral do ambiente Power BI (Power Query, DAX e governança).",
+        resume: "Plataforma de gestão tributária municipal (NFSe) e inteligência fiscal desenvolvida com C#, .NET Core, ASP.NET Core, SQL Server, PostgreSQL e camada analítica de BI.",
+        overview: "Projeto demonstrativo white-label inspirado na atuação Full Stack em sistemas corporativos de gestão tributária municipal (NFSe) e na administração completa de infraestrutura analítica de BI para acompanhamento de arrecadação, setores econômicos e recuperação de dívida ativa.",
+        context: "Sistemas fiscais municipais de missão crítica exigem alta disponibilidade, segurança, performance em consultas volumosas e visibilidade executiva sobre a receita.",
+        problem: "Necessidade de modernizar módulos legados em .NET sem indisponibilidade e unificar indicadores de arrecadação, eficiência fiscal e inadimplência em múltiplos municípios.",
+        solution: "Evolução e refatoração de sistemas web em C#, .NET Core, ASP.NET Core (MVC/Web Forms), SQL Server e PostgreSQL, combinados à estruturação de pipelines analíticos, modelagem DAX/Power Query e dashboards executivos interativos.",
+        role: "Desenvolvimento Full Stack (C#/.NET, SQL Server, PostgreSQL, JavaScript), refatoração de sistemas legados, otimização de queries e administração integral do ambiente corporativo de Power BI.",
         architecture: [
-            "Aplicações Web ASP.NET Core (MVC / Web Forms) & Bootstrap",
-            "Serviços e Regras de Negócio em C# / .NET Core (NFSe)",
-            "Bancos de Dados Relacionais (SQL Server & PostgreSQL)",
-            "Infraestrutura Power BI (Datasets Automatizados, DAX & Governança)"
+            "Aplicações Web ASP.NET Core (MVC / Web Forms) & Painéis Interativos",
+            "Regras Fiscais e Serviços em C# / .NET Core (NFSe)",
+            "Bancos Relacionais (SQL Server & PostgreSQL)",
+            "Camada Analítica & Governança BI (Power BI / DAX / Datasets Automatizados)"
         ],
         dataFlow: [],
-        tech: ["C#", ".NET Core", "ASP.NET Core", "MVC / Web Forms", "SQL Server", "PostgreSQL", "JavaScript", "Bootstrap", "Power BI", "DAX"],
-        challenges: "Evoluir e refatorar módulos legados de sistemas fiscais/tributários mantendo 100% de compatibilidade e performance nas operações municipais.",
+        tech: ["C#", ".NET Core", "ASP.NET Core", "SQL Server", "PostgreSQL", "Power BI", "DAX", "React"],
+        challenges: "Evoluir módulos tributários legados e otimizar consultas sobre milhões de notas fiscais mantendo 100% de compatibilidade e estabilidade em produção.",
         decisions: [
-            "Refatoração progressiva de consultas críticas no SQL Server e PostgreSQL para reduzir o tempo de resposta das aplicações web.",
-            "Implementação de governança de permissões e agendamentos automatizados nos workspaces corporativos."
+            "Refatoração progressiva de consultas críticas no SQL Server e PostgreSQL para reduzir tempos de resposta.",
+            "Implementação de governança de workspaces, permissões e atualizações automatizadas de datasets analíticos."
         ],
-        results: [],
-        learnings: "",
+        results: [
+            "Governança centralizada do ambiente corporativo de BI com atualização automatizada de indicadores.",
+            "Redução de gargalos de performance em rotinas fiscais e relatórios gerenciais.",
+            "Demonstração interativa multi-município com filtros anuais, mapa regional e busca em tempo real."
+        ],
+        learnings: "Domínio de regras fiscais municipais (NFSe), modernização segura de sistemas legados em .NET e governança completa de dados corporativos.",
         screenshots: [],
-        demoUrl: "https://beatriz-rizzo.vercel.app/simpliss",
+        demoUrl: "https://beatriz-rizzo.vercel.app/civictax",
         repoUrl: "",
         isPrivate: true,
-        confidentialityNotice: "Projeto corporativo privado. As informações apresentadas foram adaptadas para preservar dados, processos e informações confidenciais da empresa."
+        confidentialityNotice: "Demonstração white-label com municípios, empresas, CNPJs e valores 100% fictícios para preservação de dados corporativos."
     },
     p3: {
         id: "p3",
-        title: "MedAnalytics – Aplicação Web Full Stack de Gestão Clínica",
+        title: "MedAnalytics – Gestão Clínica, Triagem & Financeiro",
         category: "Full Stack Web (React & Node.js)",
-        filterCategories: ["fullstack", "frontend", "backend"],
+        filterCategories: ["fullstack", "frontend", "backend", "data"],
         image: "assets/img/project3.png",
         fallbackImage: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=600&auto=format&fit=crop",
-        resume: "Aplicação web Full Stack com acompanhamento em tempo real de fluxos operacionais de pronto-socorro (Protocolo de Manchester), atendimento e gestão financeira.",
-        overview: "Aplicação web interativa desenvolvida com React, Tailwind CSS e Node.js para gestão hospitalar, unindo interface moderna de alta performance, gerenciamento de filas por classificação de risco e painel financeiro integrado.",
-        context: "Sistemas de gestão clínica que demandam interfaces ágeis, responsivas e atualização dinâmica para tomada de decisão operacional.",
-        problem: "Necessidade de centralizar o acompanhamento de atendimento (Protocolo de Manchester), ocupação e indicadores financeiros em uma aplicação web intuitiva.",
-        solution: "Desenvolvimento de uma aplicação Full Stack com front-end componentizado em React + Tailwind CSS, visualização interativa com Recharts e API REST em Node.js.",
-        role: "Arquitetura e desenvolvimento do Front-end em React, estilização responsiva com Tailwind CSS e integração com serviços REST em Node.js.",
+        resume: "Aplicação web Full Stack de gestão hospitalar com monitoramento em tempo real de pronto-socorro (Protocolo de Manchester), ocupação de leitos e faturamento por convênio.",
+        overview: "Aplicação web interativa desenvolvida com React, Tailwind CSS e APIs REST para gestão hospitalar multiunidade, reunindo indicadores de giro de leitos, fila de triagem clicável por classificação de risco (Protocolo de Manchester) e controle financeiro de faturamento e glosas.",
+        context: "Unidades de saúde precisam visualizar gargalos de atendimento no pronto-socorro, taxa de ocupação e impacto de glosas de convênios em um único painel responsivo.",
+        problem: "Indicadores clínicos (triagem e leitos) e financeiros (faturamento e glosas) frequentemente ficam isolados em módulos distintos, atrasando decisões da diretoria médica.",
+        solution: "Interface componentizada em React + Tailwind CSS com visualização interativa em Recharts, filtros dinâmicos por unidade e período, fila de triagem filtrável por risco e detalhamento financeiro.",
+        role: "Arquitetura Front-end em React, design de interface responsiva com Tailwind CSS, modelagem de indicadores clínicos/financeiros e integração com APIs REST.",
         architecture: [
-            "Interface Reativa (React + Tailwind CSS)",
-            "Gerenciamento de Estado & Gráficos (Recharts)",
+            "Interface Reativa Multiunidade (React + Tailwind CSS)",
+            "Visualização Analítica & Filtros Dinâmicos (Recharts)",
             "API RESTful (Node.js)",
-            "Camada de Dados Clínicos e Financeiros"
+            "Camada de Dados Clínicos (LGPD) e Financeiros"
         ],
         dataFlow: [],
         tech: ["React", "JavaScript", "Tailwind CSS", "Node.js", "Recharts", "REST API"],
-        challenges: "",
-        decisions: [],
-        results: [],
-        learnings: "",
+        challenges: "Apresentar indicadores críticos de emergência (classificação de risco e tempo de espera) com alta legibilidade tanto em telas de monitoramento quanto em dispositivos móveis.",
+        decisions: [
+            "Interatividade direta nos cartões do Protocolo de Manchester para filtrar a fila anonimizada de pacientes.",
+            "Separação clara entre visão operacional, triagem em tempo real e auditoria de faturamento/glosas."
+        ],
+        results: [
+            "Painel multiunidade (Hospital Geral, Maternidade e Pronto Atendimento 24h) com troca instantânea de período.",
+            "Fila de triagem filtrável por gravidade clínica com identificadores anonimizados (LGPD).",
+            "Visibilidade consolidada de faturamento, glosas e participação por operadora."
+        ],
+        learnings: "Design de interfaces analíticas de alta densidade informacional com foco em clareza visual, responsividade e acessibilidade.",
         screenshots: [],
         demoUrl: "https://beatriz-rizzo.vercel.app/health",
         repoUrl: "",
         isPrivate: false,
-        confidentialityNotice: "Aplicação demonstrativa desenvolvida para evidenciar arquitetura Front-end e Full Stack em sistemas de gestão."
+        confidentialityNotice: "Aplicação demonstrativa com unidades hospitalares, pacientes anonimizados e convênios 100% fictícios."
+    }
+};
+
+export const PROJECTS_DATA_EN = {
+    p1: {
+        ...PROJECTS_DATA.p1,
+        title: "Dedo Duro – Full Stack Marketplace & Inventory Platform",
+        category: "Full Stack / SaaS & API Integrations",
+        resume: "Full-stack web platform for multichannel marketplace operations, automated inventory & order reconciliation, and sell-out analytics built with React, TypeScript, Go, FastAPI, PostgreSQL, and Supabase.",
+        overview: "End-to-end full-stack platform designed for multichannel e-commerce operations (Mercado Livre, Amazon, TikTok, Shopee, Magalu), combining an executive React/TypeScript dashboard, REST APIs, ETL data pipelines, PostgreSQL/Supabase, and automated sales, stock, and billing reconciliation.",
+        context: "High-volume multichannel e-commerce operations requiring real-time inventory visibility, coverage forecasting, replenishment tracking, and financial reconciliation.",
+        problem: "Fragmented data across multiple marketplaces, spreadsheets, and ERPs made stockout detection, sell-out tracking, and supplier order auditing slow and error-prone.",
+        solution: "Built a full-stack platform featuring a React + TypeScript executive UI, Go and Python (FastAPI) REST APIs, layered ETL pipelines (Staging, Silver, Gold), and PostgreSQL/Supabase persistence.",
+        role: "End-to-end Full Stack development: React/TypeScript interfaces, Go/FastAPI back-end services, marketplace API integrations, ETL pipelines, and PostgreSQL/Supabase data modeling.",
+        architecture: [
+            "Marketplace & ERP APIs",
+            "Back-End Services (Go / FastAPI) & ETL Ingestion",
+            "Business Rules & Reconciliation (Staging / Silver / Gold)",
+            "PostgreSQL & Supabase",
+            "Interactive Web Dashboard (React + TypeScript)"
+        ],
+        challenges: "Ensuring speed and reliability when syncing 15,000+ SKUs and 100,000+ historical records while respecting third-party API rate limits.",
+        decisions: [
+            "Decoupled architecture between the React front-end and data ingestion/reconciliation services.",
+            "PostgreSQL and Supabase for transactional integrity, security, and fast real-time queries."
+        ],
+        results: [
+            "Automated consolidation and reconciliation of 100,000+ historical sales, billing, and inventory records.",
+            "Standardized management of 15,000+ SKUs with commercial and tax rules.",
+            "Automated stock coverage alerts, sell-out analytics, and multichannel replenishment workflows."
+        ],
+        learnings: "Deep experience architecting data-heavy e-commerce systems, resilient third-party API integrations, and fast decision-making dashboards.",
+        confidentialityNotice: "Interactive demo using 100% fictional catalog, stores, and metrics to protect client confidentiality."
+    },
+    p2: {
+        ...PROJECTS_DATA.p2,
+        title: "CivicTax BI – Municipal Tax (NFSe) & Fiscal Intelligence",
+        category: "Full Stack (.NET / C#) & BI Governance",
+        resume: "Municipal tax management (electronic invoicing / NFSe) and fiscal intelligence platform built with C#, .NET Core, ASP.NET Core, SQL Server, PostgreSQL, and corporate BI analytics.",
+        overview: "White-label interactive showcase inspired by full-stack engineering on mission-critical municipal tax (NFSe) systems and end-to-end corporate Power BI governance for revenue monitoring, economic sector analytics, and tax debt recovery.",
+        context: "Mission-critical public-sector tax systems requiring high availability, strict compliance, fast query performance, and executive revenue reporting.",
+        problem: "Modernizing legacy .NET applications with zero downtime while unifying tax revenue, compliance rates, and debt recovery analytics across multiple municipalities.",
+        solution: "Refactored and evolved web applications in C#, .NET Core, ASP.NET Core (MVC/Web Forms), SQL Server, and PostgreSQL alongside automated BI datasets, DAX modeling, and interactive dashboards.",
+        role: "Full Stack development (C#/.NET, SQL Server, PostgreSQL, JavaScript), legacy code refactoring, SQL performance tuning, and full Power BI infrastructure ownership.",
+        architecture: [
+            "ASP.NET Core Web Apps (MVC / Web Forms) & Interactive Dashboards",
+            "Tax Business Rules & Services in C# / .NET Core (NFSe)",
+            "Relational Databases (SQL Server & PostgreSQL)",
+            "Analytics & BI Governance (Power BI / DAX / Automated Datasets)"
+        ],
+        challenges: "Evolving legacy tax modules and optimizing queries over millions of invoices while preserving 100% backward compatibility and production stability.",
+        decisions: [
+            "Incremental refactoring of critical SQL Server and PostgreSQL queries to cut latency.",
+            "Centralized Power BI workspace governance, permission policies, and scheduled dataset refreshes."
+        ],
+        results: [
+            "Centralized corporate BI governance with automated executive reporting.",
+            "Eliminated performance bottlenecks in high-volume fiscal queries and reports.",
+            "Multi-city interactive demo with regional map, annual filters, and instant taxpayer/debtor search."
+        ],
+        learnings: "Expertise in tax/fiscal domain rules, safe modernization of legacy .NET systems, and enterprise BI governance.",
+        confidentialityNotice: "White-label demo with 100% fictional cities, companies, tax IDs, and figures to protect corporate confidentiality."
+    },
+    p3: {
+        ...PROJECTS_DATA.p3,
+        title: "MedAnalytics – Clinical, Triage & Financial Management",
+        category: "Full Stack Web (React & Node.js)",
+        resume: "Full-stack healthcare web platform featuring real-time ER triage monitoring (Manchester Triage Protocol), bed occupancy analytics, and insurer billing/denial tracking.",
+        overview: "Interactive multi-unit hospital management web app built with React, Tailwind CSS, and REST APIs—combining bed turnover analytics, a clickable Manchester risk-classification ER queue, and healthcare billing/denial (glosas) oversight.",
+        context: "Healthcare networks need a unified, responsive view of ER bottlenecks, bed occupancy, and insurance billing performance.",
+        problem: "Clinical operations (ER queues and beds) and financial metrics (insurer billing and claim denials) are often siloed, slowing leadership decisions.",
+        solution: "Componentized React + Tailwind CSS dashboard powered by Recharts with live unit and date-range switching, interactive risk-level queue filtering, and financial breakdowns.",
+        role: "React front-end architecture, responsive UI with Tailwind CSS, clinical/financial KPI modeling, and REST API integration.",
+        architecture: [
+            "Multi-Unit Reactive UI (React + Tailwind CSS)",
+            "Interactive Analytics & Dynamic Filters (Recharts)",
+            "RESTful API (Node.js)",
+            "Anonymized Clinical & Financial Data Layer"
+        ],
+        challenges: "Presenting high-stakes ER triage and billing metrics with clarity across both wallboard monitors and mobile devices.",
+        decisions: [
+            "Interactive Manchester Triage cards that filter the live anonymized patient queue on click.",
+            "Clear workflow separation between operational overview, ER triage, and billing/denials."
+        ],
+        results: [
+            "Multi-unit hospital switching (General Hospital, Maternity, 24h Urgent Care) with period filtering.",
+            "Interactive risk-level triage queue with anonymized patient IDs.",
+            "Consolidated visibility into billing, claim denials, and insurer revenue share."
+        ],
+        learnings: "Designing information-dense operational dashboards with clean visual hierarchy and mobile responsiveness.",
+        confidentialityNotice: "Demonstration app with 100% fictional hospital units, anonymized patients, and fictional insurers."
     }
 };

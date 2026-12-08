@@ -6,8 +6,8 @@
     <meta name="description" content="Portfólio de Beatriz Tomei Rizzo - Desenvolvedora Full Stack (React, TypeScript, Go, C#/.NET, Python, PostgreSQL, Supabase e Deno).">
     
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Beatriz Tomei Rizzo | Desenvolvedora Full Stack">
-    <meta property="og:description" content="Desenvolvedora Full Stack especializada na construção de aplicações web, sistemas de gestão de marketplaces, APIs escaláveis e arquiteturas modernas.">
+    <meta property="og:title" content="Beatriz Tomei Rizzo | Full Stack Developer">
+    <meta property="og:description" content="Full Stack Developer specializing in web applications, marketplace integrations, scalable APIs, and data/BI automation.">
     <meta property="og:type" content="website">
     
     <title>Beatriz Tomei Rizzo | Desenvolvedora Full Stack</title>
@@ -18,38 +18,40 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Background Elements for Premium Feel -->
-    <div class="bg-glow bg-glow-1"></div>
-    <div class="bg-glow bg-glow-2"></div>
-    <div class="bg-glow bg-glow-3"></div>
+    <!-- Subtle Architectural Grid Background -->
+    <div class="bg-grid" aria-hidden="true"></div>
 
     <!-- Header / Navbar -->
     <header class="header" id="header">
         <div class="container header-container">
-            <a href="#" class="logo">
+            <a href="#home" class="logo">
                 <span class="logo-bracket">&lt;</span>BTR<span class="logo-bracket">/&gt;</span>
             </a>
             
             <nav class="nav" id="nav-menu">
                 <ul class="nav-list">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#about" class="nav-link">Sobre</a></li>
-                    <li><a href="#skills" class="nav-link">Habilidades</a></li>
-                    <li><a href="#projects" class="nav-link">Projetos</a></li>
-                    <li><a href="#experience" class="nav-link">Experiência</a></li>
-                    <li><a href="#education" class="nav-link">Formação</a></li>
-                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                    <li><a href="#home" class="nav-link active" data-i18n="nav.home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projetos</a></li>
+                    <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experiência</a></li>
+                    <li><a href="#education" class="nav-link" data-i18n="nav.education">Formação</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contato</a></li>
                 </ul>
             </nav>
 
             <div class="nav-actions">
+                <button class="lang-toggle-btn" id="lang-toggle" type="button" aria-label="Alternar idioma PT/EN" title="Switch Language (PT / EN)">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-toggle-label">EN</span>
+                </button>
                 <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
                     <i class="fab fa-github"></i>
                 </a>
@@ -66,49 +68,56 @@
     <main>
         <!-- Hero Section -->
         <section class="hero-section" id="home">
-            <div class="container hero-container reveal-on-scroll">
+            <div class="container hero-container reveal-on-scroll is-revealed">
                 <div class="hero-content">
-                    <span class="hero-badge"><i class="fa-solid fa-bolt"></i> Desenvolvedora Full Stack</span>
+                    <span class="hero-badge"><span class="status-dot"></span> <span data-i18n="hero.badge">Desenvolvedora Full Stack</span></span>
                     <h1 class="hero-title">
-                        Olá, me chamo <br>
+                        <span data-i18n="hero.greeting">Olá, me chamo</span> <br>
                         <span class="highlight-text">Beatriz Tomei Rizzo</span>
                     </h1>
-                    <h2 class="hero-subtitle">Desenvolvedora Full Stack</h2>
+                    <h2 class="hero-subtitle" data-i18n="hero.subtitle">Desenvolvedora Full Stack</h2>
                     <div class="hero-tech-line">
-                        <span>React</span> • <span>TypeScript</span> • <span>Go</span> • <span>Vite</span> • <span>C#/.NET</span> • <span>Python</span> • <span>PostgreSQL</span> • <span>Supabase</span> • <span>Deno</span>
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Go</span>
+                        <span>C#/.NET</span>
+                        <span>Python</span>
+                        <span>PostgreSQL</span>
+                        <span>Supabase</span>
+                        <span>Deno</span>
                     </div>
-                    <p class="hero-description">
+                    <p class="hero-description" data-i18n="hero.desc">
                         Desenvolvo e evoluo aplicações web completas, plataformas voltadas à gestão de marketplaces e sistemas corporativos de ponta a ponta. Atuo desde a construção de interfaces modernas e performáticas em React e TypeScript até o desenvolvimento de APIs, regras de negócio, processos fiscais e bancos de dados com Go, C#/.NET, Python, Deno, PostgreSQL e Supabase.
                     </p>
                     <div class="hero-cta">
-                        <a href="#projects" class="btn btn-primary">Ver Projetos <i class="fa-solid fa-arrow-down-long"></i></a>
-                        <a href="#contact" class="btn btn-secondary">Entrar em contato</a>
+                        <a href="#projects" class="btn btn-primary"><span data-i18n="hero.ctaProjects">Ver Projetos</span> <i class="fa-solid fa-arrow-down-long"></i></a>
+                        <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Entrar em contato</a>
                     </div>
                 </div>
                 <div class="hero-image-wrapper">
-                    <!-- Abstract Tech Composition -->
-                    <div class="hero-tech-composition">
-                        <svg class="tech-connections" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
-                            <line x1="74" y1="74" x2="250" y2="250" stroke="rgba(236, 72, 153, 0.45)" stroke-width="1" stroke-dasharray="4" />
-                            <line x1="426" y1="99" x2="250" y2="250" stroke="rgba(16, 185, 129, 0.45)" stroke-width="1" stroke-dasharray="4" />
-                            <line x1="49" y1="376" x2="250" y2="250" stroke="rgba(106, 13, 173, 0.55)" stroke-width="1" stroke-dasharray="4" />
-                            <line x1="401" y1="401" x2="250" y2="250" stroke="rgba(236, 72, 153, 0.45)" stroke-width="1" stroke-dasharray="4" />
-                            <line x1="501" y1="274" x2="250" y2="250" stroke="rgba(16, 185, 129, 0.45)" stroke-width="1" stroke-dasharray="4" />
-                            <line x1="-1" y1="274" x2="250" y2="250" stroke="rgba(13, 59, 102, 0.75)" stroke-width="1" stroke-dasharray="4" />
-                        </svg>
-
-                        <div class="hero-blob">
-                            <img id="avatar-img" src="assets/img/avatar.png" alt="Beatriz Rizzo - Desenvolvedora Full Stack" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop'">
+                    <div class="hero-profile-card">
+                        <div class="hero-profile-topbar">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="window-label">beatriz.rizzo — fullstack</span>
                         </div>
-                        
-                        <!-- Tech Nodes connected by lines -->
-                        <div class="tech-nodes-container">
-                            <div class="tech-node node-1" aria-label="React & TypeScript" title="React & TypeScript"><i class="fab fa-react"></i></div>
-                            <div class="tech-node node-2" aria-label="Go (Golang)" title="Go (Golang)"><span style="font-weight:800; font-size:13px;">GO</span></div>
-                            <div class="tech-node node-3" aria-label="C# .NET" title="C# / .NET Core"><span style="font-weight:bold; font-size:14px;">C#</span></div>
-                            <div class="tech-node node-4" aria-label="TypeScript & Deno" title="TypeScript / Vite / Deno"><span style="font-weight:800; font-size:13px;">TS</span></div>
-                            <div class="tech-node node-5" aria-label="Python & FastAPI" title="Python & FastAPI"><i class="fab fa-python"></i></div>
-                            <div class="tech-node node-6" aria-label="PostgreSQL & Supabase" title="PostgreSQL & Supabase"><i class="fa-solid fa-database"></i></div>
+                        <div class="hero-photo-frame">
+                            <img id="avatar-img" src="assets/img/avatar.jpeg" alt="Beatriz Tomei Rizzo - Desenvolvedora Full Stack" onerror="this.src='assets/img/avatar.png'">
+                        </div>
+                        <div class="hero-profile-meta">
+                            <div class="meta-row">
+                                <span class="meta-key">location</span>
+                                <span class="meta-val">São Paulo, BR (UTC-3)</span>
+                            </div>
+                            <div class="meta-row">
+                                <span class="meta-key">focus</span>
+                                <span class="meta-val">Web Apps • APIs • Data/BI</span>
+                            </div>
+                            <div class="meta-row">
+                                <span class="meta-key">status</span>
+                                <span class="meta-val meta-val-online"><span class="status-dot"></span> Open to projects</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -119,51 +128,51 @@
         <section class="about-section section-padding" id="about">
             <div class="container reveal-on-scroll">
                 <div class="section-header">
-                    <span class="section-subtitle">Conheça-me</span>
-                    <h2 class="section-title">Sobre Mim</h2>
+                    <span class="section-subtitle" data-i18n="about.subtitle">Conheça-me</span>
+                    <h2 class="section-title" data-i18n="about.title">Sobre Mim</h2>
                     <div class="section-underline"></div>
                 </div>
                 <div class="about-grid">
                     <div class="about-text-content">
-                        <h3 class="about-intro">
+                        <h3 class="about-intro" data-i18n-html="about.intro">
                             Sou <span class="highlight-text">Desenvolvedora Full Stack</span> com foco na construção e evolução de sistemas web completos, integrações de APIs e regras de negócio.
                         </h3>
-                        <p class="about-paragraph">
+                        <p class="about-paragraph" data-i18n="about.p1">
                             Atuo no desenvolvimento de plataformas voltadas à gestão de marketplaces (Mercado Livre, TikTok, Amazon), soluções para gestão de pedidos, faturamento, precificação e processos fiscais (incluindo sistemas tributários municipais e NFSe), além de aplicações corporativas de alta criticidade.
                         </p>
-                        <p class="about-paragraph">
+                        <p class="about-paragraph" data-i18n-html="about.p2">
                             Trabalho com <strong>React, TypeScript, Go, Vite, C# (.NET Core / ASP.NET Core), Python, Deno, PostgreSQL, Supabase e SQL Server</strong>, unindo arquitetura Front-end moderna, Back-end escalável e conciliação de dados financeiros e operacionais com foco em automação, performance, segurança e confiabilidade.
                         </p>
                         <div class="about-stats-grid">
                             <div class="stat-card">
                                 <span class="stat-number">2+</span>
-                                <span class="stat-label">Anos de Exp.</span>
+                                <span class="stat-label" data-i18n="about.stat1">Anos de Exp.</span>
                             </div>
                             <div class="stat-card">
-                                <span class="stat-number">10+</span>
-                                <span class="stat-label">Projetos & Sistemas</span>
+                                <span class="stat-number">100k+</span>
+                                <span class="stat-label" data-i18n="about.stat2">Registros Conciliados</span>
                             </div>
                             <div class="stat-card">
-                                <span class="stat-number">6+</span>
-                                <span class="stat-label">Certificações</span>
+                                <span class="stat-number">15k+</span>
+                                <span class="stat-label" data-i18n="about.stat3">SKUs Integrados</span>
                             </div>
                         </div>
                     </div>
                     <div class="about-info-cards">
                         <div class="info-card">
                             <div class="info-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                            <h4 class="info-card-title">Front-end Moderno & Reativo</h4>
-                            <p class="info-card-desc">Desenvolvimento de interfaces dinâmicas, componentizadas e responsivas com React, TypeScript, Vite, JavaScript, Tailwind CSS e Bootstrap.</p>
+                            <h4 class="info-card-title" data-i18n="about.card1Title">Front-end Moderno &amp; Reativo</h4>
+                            <p class="info-card-desc" data-i18n="about.card1Desc">Desenvolvimento de interfaces dinâmicas, componentizadas e responsivas com React, TypeScript, Vite, JavaScript, Tailwind CSS e Bootstrap.</p>
                         </div>
                         <div class="info-card">
                             <div class="info-card-icon"><i class="fa-solid fa-code-merge"></i></div>
-                            <h4 class="info-card-title">Back-end, APIs & Marketplaces</h4>
-                            <p class="info-card-desc">Construção de serviços em Go, C#/.NET Core, Python e Deno, integrando Mercado Livre, TikTok, Amazon, faturamento, precificação e regras fiscais (NFSe).</p>
+                            <h4 class="info-card-title" data-i18n="about.card2Title">Back-end, APIs &amp; Marketplaces</h4>
+                            <p class="info-card-desc" data-i18n="about.card2Desc">Construção de serviços em Go, C#/.NET Core, Python e Deno, integrando Mercado Livre, TikTok, Amazon, faturamento, precificação e regras fiscais (NFSe).</p>
                         </div>
                         <div class="info-card">
                             <div class="info-card-icon"><i class="fa-solid fa-database"></i></div>
-                            <h4 class="info-card-title">Banco de Dados, Automação & BI</h4>
-                            <p class="info-card-desc">Modelagem em PostgreSQL, Supabase e SQL Server, conciliação financeira e operacional, automação de rotinas e governança de indicadores em Power BI.</p>
+                            <h4 class="info-card-title" data-i18n="about.card3Title">Banco de Dados, Automação &amp; BI</h4>
+                            <p class="info-card-desc" data-i18n="about.card3Desc">Modelagem em PostgreSQL, Supabase e SQL Server, conciliação financeira e operacional, automação de rotinas e governança de indicadores em Power BI.</p>
                         </div>
                     </div>
                 </div>
@@ -174,8 +183,8 @@
         <section class="workflow-section section-padding" id="workflow">
             <div class="container reveal-on-scroll">
                 <div class="section-header">
-                    <span class="section-subtitle">Meu Processo</span>
-                    <h2 class="section-title">Como construo soluções Full Stack</h2>
+                    <span class="section-subtitle" data-i18n="workflow.subtitle">Meu Processo</span>
+                    <h2 class="section-title" data-i18n="workflow.title">Como construo soluções Full Stack</h2>
                     <div class="section-underline"></div>
                 </div>
                 
@@ -183,8 +192,8 @@
                     <div class="workflow-step">
                         <div class="step-icon"><i class="fa-regular fa-comments"></i></div>
                         <div class="step-content">
-                            <h4>1. Produto & Regras de Negócio</h4>
-                            <p>Entendimento profundo dos fluxos operacionais, comerciais e fiscais para desenhar soluções alinhadas ao negócio.</p>
+                            <h4 data-i18n="workflow.s1Title">1. Produto &amp; Regras de Negócio</h4>
+                            <p data-i18n="workflow.s1Desc">Entendimento profundo dos fluxos operacionais, comerciais e fiscais para desenhar soluções alinhadas ao negócio.</p>
                         </div>
                     </div>
                     <div class="workflow-connector"></div>
@@ -192,8 +201,8 @@
                     <div class="workflow-step">
                         <div class="step-icon"><i class="fa-solid fa-server"></i></div>
                         <div class="step-content">
-                            <h4>2. Back-end, APIs & Banco</h4>
-                            <p>Desenvolvimento de serviços escaláveis (Go, .NET, Python, Deno) e modelagem segura em PostgreSQL, Supabase e SQL Server.</p>
+                            <h4 data-i18n="workflow.s2Title">2. Back-end, APIs &amp; Banco</h4>
+                            <p data-i18n="workflow.s2Desc">Desenvolvimento de serviços escaláveis (Go, .NET, Python, Deno) e modelagem segura em PostgreSQL, Supabase e SQL Server.</p>
                         </div>
                     </div>
                     <div class="workflow-connector"></div>
@@ -201,8 +210,8 @@
                     <div class="workflow-step">
                         <div class="step-icon"><i class="fa-solid fa-laptop-code"></i></div>
                         <div class="step-content">
-                            <h4>3. Front-end & Integrações</h4>
-                            <p>Criação de interfaces ágeis com React, TypeScript e Vite conectadas a APIs próprias e ecossistemas como Mercado Livre, TikTok e Amazon.</p>
+                            <h4 data-i18n="workflow.s3Title">3. Front-end &amp; Integrações</h4>
+                            <p data-i18n="workflow.s3Desc">Criação de interfaces ágeis com React, TypeScript e Vite conectadas a APIs próprias e ecossistemas como Mercado Livre, TikTok e Amazon.</p>
                         </div>
                     </div>
                     <div class="workflow-connector"></div>
@@ -210,8 +219,8 @@
                     <div class="workflow-step">
                         <div class="step-icon"><i class="fa-solid fa-shield-halved"></i></div>
                         <div class="step-content">
-                            <h4>4. Performance & Confiabilidade</h4>
-                            <p>Automação de processos, conciliação financeira/operacional, refatoração contínua, segurança e entrega em produção.</p>
+                            <h4 data-i18n="workflow.s4Title">4. Performance &amp; Confiabilidade</h4>
+                            <p data-i18n="workflow.s4Desc">Automação de processos, conciliação financeira/operacional, refatoração contínua, segurança e entrega em produção.</p>
                         </div>
                     </div>
                 </div>
@@ -222,18 +231,12 @@
         <section class="skills-section section-padding" id="skills">
             <div class="container reveal-on-scroll">
                 <div class="section-header">
-                    <span class="section-subtitle">Stack Tecnológica</span>
-                    <h2 class="section-title">Minhas Especialidades Full Stack</h2>
+                    <span class="section-subtitle" data-i18n="skills.subtitle">Stack Tecnológica</span>
+                    <h2 class="section-title" data-i18n="skills.title">Minhas Especialidades Full Stack</h2>
                     <div class="section-underline"></div>
                 </div>
                 
-                <!-- Injected via ES Modules / JavaScript -->
-                <div class="skills-grid" id="skills-container">
-                    <div class="loading-state" style="text-align: center; color: var(--text-secondary); grid-column: 1 / -1; padding: 40px;">
-                        <i class="fa-solid fa-spinner fa-spin" style="font-size: 24px; margin-bottom: 16px;"></i>
-                        <p>Carregando stack tecnológica...</p>
-                    </div>
-                </div>
+                <div class="skills-grid" id="skills-container"></div>
             </div>
         </section>
 
@@ -241,103 +244,30 @@
         <section class="projects-section section-padding" id="projects">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-subtitle">Vitrine</span>
-                    <h2 class="section-title">Projetos em Destaque</h2>
+                    <span class="section-subtitle" data-i18n="projects.subtitle">Vitrine</span>
+                    <h2 class="section-title" data-i18n="projects.title">Projetos em Destaque</h2>
                     <div class="section-underline"></div>
                 </div>
 
                 <div class="projects-filter">
-                    <button class="filter-btn active" data-filter="all">Todos</button>
-                    <button class="filter-btn" data-filter="fullstack">Full Stack & SaaS</button>
-                    <button class="filter-btn" data-filter="backend">Back-End & APIs</button>
-                    <button class="filter-btn" data-filter="frontend">Front-End & UI</button>
-                    <button class="filter-btn" data-filter="data">Dados & BI</button>
+                    <button class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">Todos</button>
+                    <button class="filter-btn" data-filter="fullstack" data-i18n="projects.filterFullstack">Full Stack &amp; SaaS</button>
+                    <button class="filter-btn" data-filter="backend" data-i18n="projects.filterBackend">Back-End &amp; APIs</button>
+                    <button class="filter-btn" data-filter="frontend" data-i18n="projects.filterFrontend">Front-End &amp; UI</button>
+                    <button class="filter-btn" data-filter="data" data-i18n="projects.filterData">Dados &amp; BI</button>
                 </div>
 
-                <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card" data-category="fullstack backend frontend data" data-project-id="p1">
-                        <div class="project-image">
-                            <img src="assets/img/project1.png" alt="Sistema Dedo Duro" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop'">
-                            <div class="project-overlay">
-                                <span class="btn-view-details">Ver Estudo de Caso <i class="fa-solid fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-tag">Desenvolvimento Full Stack / SaaS & Dados</span>
-                            <h3 class="project-title">Sistema Dedo Duro - Marketplaces & Estoque</h3>
-                            <p class="project-desc">
-                                Plataforma web Full Stack para gestão de marketplaces, conciliação automática de estoque, pedidos e sell-out com painel em React, APIs REST, ETL, PostgreSQL e Supabase.
-                            </p>
-                            <div class="project-tech">
-                                <span>React</span>
-                                <span>TypeScript</span>
-                                <span>FastAPI</span>
-                                <span>PostgreSQL</span>
-                                <span>Supabase</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card" data-category="fullstack backend data" data-project-id="p2">
-                        <div class="project-image">
-                            <img src="assets/img/project2.png" alt="Simpliss Sistemas & Analytics" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop'">
-                            <div class="project-overlay">
-                                <span class="btn-view-details">Ver Estudo de Caso <i class="fa-solid fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-tag">Full Stack (.NET / C#) & Governança BI</span>
-                            <h3 class="project-title">Simpliss – Sistemas Web, NFSe & Analytics</h3>
-                            <p class="project-desc">
-                                Sistemas web em C#, .NET Core e ASP.NET Core (MVC/Web Forms) voltados à gestão tributária municipal (NFSe), integrados a SQL Server, PostgreSQL e infraestrutura Power BI.
-                            </p>
-                            <div class="project-tech">
-                                <span>C# .NET Core</span>
-                                <span>ASP.NET MVC</span>
-                                <span>SQL Server</span>
-                                <span>PostgreSQL</span>
-                                <span>Power BI</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card" data-category="fullstack frontend backend" data-project-id="p3">
-                        <div class="project-image">
-                            <img src="assets/img/project3.png" alt="MedAnalytics" onerror="this.src='https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=600&auto=format&fit=crop'">
-                            <div class="project-overlay">
-                                <span class="btn-view-details">Ver Estudo de Caso <i class="fa-solid fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-tag">Full Stack Web (React & Node.js)</span>
-                            <h3 class="project-title">MedAnalytics – Gestão Clínica & Financeira</h3>
-                            <p class="project-desc">
-                                Aplicação web Full Stack de gestão hospitalar com acompanhamento em tempo real de fluxos de pronto-socorro (Protocolo de Manchester), atendimento e finanças.
-                            </p>
-                            <div class="project-tech">
-                                <span>React.js</span>
-                                <span>Tailwind CSS</span>
-                                <span>Node.js</span>
-                                <span>Recharts</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <div class="projects-grid" id="projects-grid"></div>
             </div>
         </section>
 
         <!-- Project Detail Modal -->
-        <div class="modal" id="project-modal">
+        <div class="modal" id="project-modal" aria-hidden="true">
             <div class="modal-content">
                 <button class="modal-close" id="modal-close" aria-label="Fechar modal">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
-                <div class="modal-body" id="modal-body">
-                    <!-- Dynamic content injected by JavaScript -->
-                </div>
+                <div class="modal-body" id="modal-body"></div>
             </div>
         </div>
 
@@ -345,73 +275,30 @@
         <section class="experience-section section-padding" id="experience">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-subtitle">Minha Jornada</span>
-                    <h2 class="section-title">Experiência Profissional</h2>
+                    <span class="section-subtitle" data-i18n="experience.subtitle">Minha Jornada</span>
+                    <h2 class="section-title" data-i18n="experience.title">Experiência Profissional</h2>
                     <div class="section-underline"></div>
                 </div>
                 
-                <div class="timeline" id="experience-timeline">
-                    <!-- Dynamic timeline items injected by JavaScript -->
-                    <div class="loading-state" style="text-align: center; color: var(--text-secondary); padding: 40px;">
-                        <i class="fa-solid fa-spinner fa-spin" style="font-size: 24px; margin-bottom: 16px;"></i>
-                        <p>Carregando experiências...</p>
-                    </div>
-                </div>
+                <div class="timeline" id="experience-timeline"></div>
             </div>
         </section>
 
-        <!-- Education & Timeline Section -->
+        <!-- Education & Certifications Section -->
         <section class="education-section section-padding" id="education">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-subtitle">Minha Base</span>
-                    <h2 class="section-title">Formação</h2>
+                    <span class="section-subtitle" data-i18n="education.subtitle">Minha Base</span>
+                    <h2 class="section-title" data-i18n="education.title">Formação</h2>
                     <div class="section-underline"></div>
                 </div>
                 
-                <div class="timeline" id="education-timeline">
-                    <!-- Dynamic timeline items injected by JavaScript -->
-                    <div class="loading-state" style="text-align: center; color: var(--text-secondary); padding: 40px;">
-                        <i class="fa-solid fa-spinner fa-spin" style="font-size: 24px; margin-bottom: 16px;"></i>
-                        <p>Carregando formação...</p>
-                    </div>
-                </div>
+                <div class="timeline" id="education-timeline"></div>
 
                 <!-- Certifications Grid -->
                 <div class="certifications-container" style="margin-top: 80px;">
-                    <h3 style="text-align: center; font-family: var(--font-heading); font-size: 26px; margin-bottom: 40px;">Cursos & Certificações</h3>
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-                        <div class="info-card" style="padding: 24px;">
-                            <span style="color: var(--color-secondary); font-weight: 700; font-size: 12px; text-transform: uppercase;">USP ESALQ • 2026</span>
-                            <h4 style="font-family: var(--font-heading); margin: 8px 0; font-size: 16px;">Engenharia de Prompt para Engenheiros de Software</h4>
-                            <p style="color: var(--text-secondary); font-size: 13px; line-height: 1.4;">Foco em arquitetura, otimização de prompts e integração prática de LLMs em sistemas de software para automação e produtividade.</p>
-                        </div>
-                        <div class="info-card" style="padding: 24px;">
-                            <span style="color: var(--color-secondary); font-weight: 700; font-size: 12px; text-transform: uppercase;">USP ESALQ • 2026</span>
-                            <h4 style="font-family: var(--font-heading); margin: 8px 0; font-size: 16px;">Introdução ao Machine Learning com Python</h4>
-                            <p style="color: var(--text-secondary); font-size: 13px; line-height: 1.4;">Fundamentos de ML aplicados à modelagem e processamento inteligente em aplicações Python.</p>
-                        </div>
-                        <div class="info-card" style="padding: 24px;">
-                            <span style="color: var(--color-secondary); font-weight: 700; font-size: 12px; text-transform: uppercase;">Bootcamp • DIO & Vivo</span>
-                            <h4 style="font-family: var(--font-heading); margin: 8px 0; font-size: 16px;">Python AI Backend Developer</h4>
-                            <p style="color: var(--text-secondary); font-size: 13px; line-height: 1.4;">Desenvolvimento back-end estruturado, criação de APIs REST com FastAPI e integração de serviços digitais.</p>
-                        </div>
-                        <div class="info-card" style="padding: 24px;">
-                            <span style="color: var(--color-secondary); font-weight: 700; font-size: 12px; text-transform: uppercase;">Bootcamp • DIO & Santander</span>
-                            <h4 style="font-family: var(--font-heading); margin: 8px 0; font-size: 16px;">Santander Bootcamp: Trilha AWS</h4>
-                            <p style="color: var(--text-secondary); font-size: 13px; line-height: 1.4;">Desenvolvimento de aplicações e infraestrutura em nuvem utilizando os principais serviços da AWS.</p>
-                        </div>
-                        <div class="info-card" style="padding: 24px;">
-                            <span style="color: var(--color-secondary); font-weight: 700; font-size: 12px; text-transform: uppercase;">AWS Academy</span>
-                            <h4 style="font-family: var(--font-heading); margin: 8px 0; font-size: 16px;">AWS Academy Cloud Foundation</h4>
-                            <p style="color: var(--text-secondary); font-size: 13px; line-height: 1.4;">Conceitos fundamentais de arquitetura de nuvem, escalabilidade, segurança e serviços AWS.</p>
-                        </div>
-                        <div class="info-card" style="padding: 24px;">
-                            <span style="color: var(--color-secondary); font-weight: 700; font-size: 12px; text-transform: uppercase;">Datacamp</span>
-                            <h4 style="font-family: var(--font-heading); margin: 8px 0; font-size: 16px;">Analista de Dados no Power BI</h4>
-                            <p style="color: var(--text-secondary); font-size: 13px; line-height: 1.4;">Modelagem de dados (Power Query e DAX), dashboards corporativos e governança analítica.</p>
-                        </div>
-                    </div>
+                    <h3 data-i18n="education.certsTitle" style="text-align: center; font-family: var(--font-heading); font-size: 26px; margin-bottom: 40px;">Cursos &amp; Certificações</h3>
+                    <div id="certifications-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;"></div>
                 </div>
             </div>
         </section>
@@ -419,16 +306,16 @@
         <!-- Contact Section -->
         <section class="contact-section section-padding" id="contact">
             <div class="container reveal-on-scroll">
-                <div class="section-header reveal-on-scroll">
-                    <span class="section-subtitle">Contato</span>
-                    <h2 class="section-title">Vamos construir algo juntos?</h2>
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="contact.subtitle">Contato</span>
+                    <h2 class="section-title" data-i18n="contact.title">Vamos construir algo juntos?</h2>
                     <div class="section-underline"></div>
                 </div>
                 
                 <div class="contact-grid">
-                    <div class="contact-info reveal-on-scroll">
-                        <h3>Tem uma oportunidade ou projeto Full Stack?</h3>
-                        <p>Estou disponível para oportunidades e projetos como Desenvolvedora Full Stack — atuando no desenvolvimento de aplicações web ponta a ponta (React, TypeScript, Go, C#/.NET, Python, Deno, PostgreSQL e Supabase), integrações com marketplaces, APIs e sistemas corporativos.</p>
+                    <div class="contact-info">
+                        <h3 data-i18n="contact.heading">Tem uma oportunidade ou projeto Full Stack?</h3>
+                        <p class="contact-text" data-i18n="contact.desc">Estou disponível para oportunidades e projetos como Desenvolvedora Full Stack — atuando no desenvolvimento de aplicações web ponta a ponta (React, TypeScript, Go, C#/.NET, Python, Deno, PostgreSQL e Supabase), integrações com marketplaces, APIs e sistemas corporativos.</p>
                         
                         <div class="contact-details-list">
                             <div class="contact-detail-item">
@@ -445,8 +332,8 @@
                                     <i class="fa-solid fa-location-dot"></i>
                                 </div>
                                 <div class="contact-detail-text">
-                                    <span>Localização</span>
-                                    <strong>São João da Boa Vista, SP (Disponível Presencial / Híbrido / Remoto)</strong>
+                                    <span data-i18n="contact.locationLabel">Localização</span>
+                                    <strong data-i18n="contact.locationValue">São João da Boa Vista, SP (Remoto / Híbrido / Internacional)</strong>
                                 </div>
                             </div>
                         </div>
@@ -460,32 +347,32 @@
                     <div class="contact-form-container">
                         <form id="contact-form" class="contact-form">
                             <div class="form-group">
-                                <label for="name">Nome Completo</label>
-                                <input type="text" id="name" name="name" placeholder="Ex: Maria Silva" required>
+                                <label for="name" data-i18n="contact.formName">Nome Completo</label>
+                                <input type="text" id="name" name="name" placeholder="Ex: Maria Silva" data-i18n-placeholder="contact.formNamePh" required>
                             </div>
                             <div class="form-group">
-                                <label for="email">Seu E-mail</label>
-                                <input type="email" id="email" name="email" placeholder="Ex: maria@email.com" required>
+                                <label for="email" data-i18n="contact.formEmail">Seu E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="Ex: maria@email.com" data-i18n-placeholder="contact.formEmailPh" required>
                             </div>
                             <div class="form-group">
-                                <label for="subject">Tipo de Contato</label>
-                                <select id="subject" name="subject" required style="width: 100%; padding: 12px; background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); color: var(--text-primary); border-radius: var(--border-radius-sm);">
-                                    <option value="" disabled selected>Selecione um assunto...</option>
-                                    <option value="Oportunidade Full Stack">Oportunidade Full Stack</option>
-                                    <option value="Desenvolvimento de Sistema Web / SaaS">Desenvolvimento de Sistema Web / SaaS</option>
-                                    <option value="Desenvolvimento Front-end (React / TypeScript)">Desenvolvimento Front-end (React / TypeScript)</option>
-                                    <option value="Desenvolvimento Back-end (Go / .NET / Python)">Desenvolvimento Back-end (Go / .NET / Python)</option>
-                                    <option value="Integração de APIs & Marketplaces">Integração de APIs & Marketplaces</option>
-                                    <option value="Automação & Conciliação de Dados">Automação & Conciliação de Dados</option>
-                                    <option value="Outro">Outro</option>
+                                <label for="subject" data-i18n="contact.formSubject">Tipo de Contato</label>
+                                <select id="subject" name="subject" required style="width: 100%; padding: 12px; background: rgba(15,23,42,0.7); border: 1px solid var(--border-color); color: var(--text-primary); border-radius: var(--border-radius-sm);">
+                                    <option value="" disabled selected data-i18n="contact.optDefault">Selecione um assunto...</option>
+                                    <option value="Oportunidade Full Stack" data-i18n="contact.opt1">Oportunidade Full Stack</option>
+                                    <option value="Desenvolvimento de Sistema Web / SaaS" data-i18n="contact.opt2">Desenvolvimento de Sistema Web / SaaS</option>
+                                    <option value="Desenvolvimento Front-end (React / TypeScript)" data-i18n="contact.opt3">Desenvolvimento Front-end (React / TypeScript)</option>
+                                    <option value="Desenvolvimento Back-end (Go / .NET / Python)" data-i18n="contact.opt4">Desenvolvimento Back-end (Go / .NET / Python)</option>
+                                    <option value="Integração de APIs & Marketplaces" data-i18n="contact.opt5">Integração de APIs &amp; Marketplaces</option>
+                                    <option value="Automação & Conciliação de Dados" data-i18n="contact.opt6">Automação &amp; Conciliação de Dados</option>
+                                    <option value="Outro" data-i18n="contact.opt7">Outro</option>
                                 </select>
                             </div>
                             <div class="form-group">
-                                <label for="message">Mensagem</label>
-                                <textarea id="message" name="message" placeholder="Escreva sua mensagem aqui..." rows="5" required></textarea>
+                                <label for="message" data-i18n="contact.formMessage">Mensagem</label>
+                                <textarea id="message" name="message" placeholder="Escreva sua mensagem aqui..." data-i18n-placeholder="contact.formMessagePh" rows="5" required></textarea>
                             </div>
                             <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
-                                Enviar Mensagem <i class="fa-solid fa-paper-plane"></i>
+                                <span data-i18n="contact.formSubmit">Enviar Mensagem</span> <i class="fa-solid fa-paper-plane"></i>
                             </button>
                             <div class="form-status" id="form-status"></div>
                         </form>
@@ -500,16 +387,16 @@
             <div class="footer-container">
                 <div class="footer-brand">
                     <h2 class="logo">&lt;BTR/&gt;</h2>
-                    <p>Desenvolvedora Full Stack</p>
+                    <p data-i18n="footer.role">Desenvolvedora Full Stack</p>
                 </div>
                 <div class="footer-social">
                     <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/beatriz-tomei-rizzo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://linkedin.com/in/beatriz-tomei-rizzo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                     <a href="mailto:beatriztrizzo@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year"></span> Beatriz Tomei Rizzo. Todos os direitos reservados.</p>
+                <p>&copy; <span id="current-year"></span> Beatriz Tomei Rizzo. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
             </div>
         </div>
     </footer>

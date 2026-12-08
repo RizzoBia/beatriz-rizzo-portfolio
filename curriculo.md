@@ -14,20 +14,20 @@ Desenvolvedora Full Stack com atuação prática no desenvolvimento e evolução
 
 ## Experiência Profissional
 
-### **Alcavie Systems** | São João da Boa Vista, SP · Presencial  
-*Desenvolvedora Full Stack · Tempo integral* (09/2026 – O momento)  
+### **Alcavie Systems** | São João da Boa Vista, SP  
+*Desenvolvedora Full Stack* (09/2026 – O momento)  
 * Atuo como Programadora Júnior no desenvolvimento e evolução de sistemas voltados à gestão de marketplaces, integrando APIs, dados e regras de negócio.
 * Trabalho com **React, TypeScript, Go, Vite, PostgreSQL, Supabase e Deno**, desenvolvendo funcionalidades e integrações com **Mercado Livre, TikTok e Amazon**, além de soluções para gestão de pedidos, faturamento, precificação e processos fiscais.
 * Também atuo na análise e conciliação de dados financeiros e operacionais, com foco em automação, performance, segurança e confiabilidade das informações.
 
-### **Grupo Sandrini** | São João da Boa Vista, SP · Presencial  
-*Analista de Dados & Desenvolvedora Full Stack · Tempo integral* (02/2026 – 09/2026 · 8 meses)  
+### **Grupo Sandrini** | São João da Boa Vista, SP  
+*Analista de Dados & Desenvolvedora Full Stack* (02/2026 – 09/2026 · 8 meses)  
 * Atuação no desenvolvimento e evolução de sistemas voltados à gestão de marketplaces, integrando APIs, dados e regras de negócio.
 * Desenvolvimento de funcionalidades e integrações com Mercado Livre, TikTok e Amazon (gestão de pedidos, faturamento, precificação e processos fiscais) utilizando **React, TypeScript, Go, Python (FastAPI), Vite, PostgreSQL, Supabase e Deno**.
 * Análise e conciliação de dados financeiros e operacionais, com foco em automação, performance, segurança e confiabilidade das informações.
 
-### **Simpliss Sistemas de Informação** | São João da Boa Vista, SP · Presencial  
-*Desenvolvedora Full Stack · Estágio* (01/2025 – 02/2026 · 1 ano e 2 meses)  
+### **Simpliss Sistemas de Informação** | São João da Boa Vista, SP  
+*Desenvolvedora Full Stack* (01/2025 – 02/2026 · 1 ano e 2 meses)  
 * Suporte técnico e resolução de chamados (incidentes, requisições e melhorias).
 * Desenvolvimento e manutenção de sistemas web com **C#, .NET Core, ASP.NET Core (MVC/Web Forms), SQL Server, PostgreSQL, JavaScript e Bootstrap**.
 * Atuação em sistemas de gestão tributária municipal, com foco em **NFSe (padrão SIMPLISS)**.
