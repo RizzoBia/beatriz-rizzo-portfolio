@@ -33,7 +33,7 @@ export const PROJECTS_DATA = {
         ],
         learnings: "Aprofundamento em arquiteturas orientadas a dados para e-commerce, integrações resilientes de APIs e UX focada em tomada de decisão rápida.",
         screenshots: [],
-        demoUrl: "https://portfolio-demos-sandy.vercel.app",
+        demoUrl: "https://beatriz-rizzo.vercel.app/dedoduro",
         repoUrl: "",
         isPrivate: false,
         confidentialityNotice: "Demonstração interativa com catálogo, lojas e métricas 100% fictícios para preservação de confidencialidade."

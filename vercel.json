@@ -2,6 +2,8 @@
   "rewrites": [
     { "source": "/briefing", "destination": "/briefing-destaque-turismo.html" },
     { "source": "/destaque-turismo", "destination": "/briefing-destaque-turismo.html" },
+    { "source": "/dedoduro/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/dedoduro/:match*" },
+    { "source": "/dedoduro", "destination": "https://portfolio-demos-sandy.vercel.app/dedoduro" },
     { "source": "/civictax/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/civictax/:match*" },
     { "source": "/civictax", "destination": "https://portfolio-demos-sandy.vercel.app/civictax" },
     { "source": "/simpliss/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/simpliss/:match*" },
