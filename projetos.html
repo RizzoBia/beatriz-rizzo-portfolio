@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos desenvolvidos por Beatriz Tomei Rizzo — Aplicações Full Stack, dashboards BI interativos e sites comerciais em produção.">
+
+    <title>Projetos | Beatriz Tomei Rizzo</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="projetos">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <span class="logo-bracket">&lt;</span>BTR<span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="/" class="nav-link" data-nav="home" data-i18n="nav.home">Home</a></li>
+                    <li><a href="/sobre" class="nav-link" data-nav="sobre" data-i18n="nav.about">Sobre</a></li>
+                    <li><a href="/habilidades" class="nav-link" data-nav="habilidades" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="/projetos" class="nav-link active" data-nav="projetos" data-i18n="nav.projects">Projetos</a></li>
+                    <li><a href="/contato" class="nav-link" data-nav="contato" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="lang-toggle-btn" id="lang-toggle" type="button" aria-label="Alternar idioma PT/EN" title="Switch Language (PT / EN)">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-toggle-label">EN</span>
+                </button>
+                <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/beatriz-tomei-rizzo/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu de Navegação">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Compact Page Hero -->
+        <section class="page-hero">
+            <div class="container reveal-on-scroll is-revealed">
+                <div class="page-breadcrumb">
+                    <a href="/" data-i18n="nav.home">Home</a>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <span data-i18n="nav.projects">Projetos</span>
+                </div>
+                <span class="section-subtitle" data-i18n="projects.subtitle">Vitrine Completa</span>
+                <h1 class="page-hero-title" data-i18n="projects.title">Projetos em Destaque</h1>
+                <p class="page-hero-desc" data-i18n="projects.pageDesc">
+                    Explore sistemas Full Stack interativos, dashboards analíticos e sites reais em produção. Clique em qualquer projeto para abrir o estudo de caso ou testar ao vivo.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="container">
+                <div class="projects-toolbar">
+                    <div class="projects-filter">
+                        <button class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">Todos</button>
+                        <button class="filter-btn" data-filter="fullstack" data-i18n="projects.filterFullstack">Full Stack &amp; SaaS</button>
+                        <button class="filter-btn" data-filter="frontend" data-i18n="projects.filterFrontend">Sites &amp; Front-End</button>
+                        <button class="filter-btn" data-filter="backend" data-i18n="projects.filterBackend">Back-End &amp; APIs</button>
+                        <button class="filter-btn" data-filter="data" data-i18n="projects.filterData">Dados &amp; BI</button>
+                    </div>
+                    <span class="projects-count" id="projects-count"></span>
+                </div>
+
+                <div class="projects-grid projects-grid-2" id="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- Next Page CTA -->
+        <section class="page-cta-section">
+            <div class="container">
+                <div class="page-cta-box reveal-on-scroll">
+                    <div>
+                        <span class="section-subtitle" data-i18n="projects.ctaSubtitle">Sob Medida</span>
+                        <h2 data-i18n="projects.ctaTitle">Precisa de um site profissional, sistema web ou integração?</h2>
+                    </div>
+                    <div class="page-cta-actions">
+                        <a href="/contato" class="btn btn-primary"><span data-i18n="projects.ctaBtn">Solicitar orçamento ou conversar</span> <i class="fa-solid fa-paper-plane"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Detail Modal -->
+        <div class="modal" id="project-modal" aria-hidden="true">
+            <div class="modal-content">
+                <button class="modal-close" id="modal-close" aria-label="Fechar modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="modal-body" id="modal-body"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="/" class="logo"><span class="logo-bracket">&lt;</span>BTR<span class="logo-bracket">/&gt;</span></a>
+                    <p data-i18n="footer.role">Desenvolvedora Full Stack</p>
+                </div>
+                <nav class="footer-nav" aria-label="Navegação do rodapé">
+                    <a href="/" data-i18n="nav.home">Home</a>
+                    <a href="/sobre" data-i18n="nav.about">Sobre</a>
+                    <a href="/habilidades" data-i18n="nav.skills">Habilidades</a>
+                    <a href="/projetos" data-i18n="nav.projects">Projetos</a>
+                    <a href="/contato" data-i18n="nav.contact">Contato</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/beatriz-tomei-rizzo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:beatriztrizzo@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Beatriz Tomei Rizzo. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

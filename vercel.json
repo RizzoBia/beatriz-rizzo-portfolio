@@ -1,5 +1,13 @@
 {
   "rewrites": [
+    { "source": "/sobre", "destination": "/sobre.html" },
+    { "source": "/about", "destination": "/sobre.html" },
+    { "source": "/habilidades", "destination": "/habilidades.html" },
+    { "source": "/skills", "destination": "/habilidades.html" },
+    { "source": "/projetos", "destination": "/projetos.html" },
+    { "source": "/projects", "destination": "/projetos.html" },
+    { "source": "/contato", "destination": "/contato.html" },
+    { "source": "/contact", "destination": "/contato.html" },
     { "source": "/briefing", "destination": "/briefing-destaque-turismo.html" },
     { "source": "/destaque-turismo", "destination": "/briefing-destaque-turismo.html" },
     { "source": "/dedoduro/:match*", "destination": "https://portfolio-demos-sandy.vercel.app/dedoduro/:match*" },

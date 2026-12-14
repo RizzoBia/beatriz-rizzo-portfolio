@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com Beatriz Tomei Rizzo para oportunidades Full Stack, desenvolvimento de sites, sistemas web, APIs e integrações.">
+
+    <title>Contato | Beatriz Tomei Rizzo</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contato">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <span class="logo-bracket">&lt;</span>BTR<span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="/" class="nav-link" data-nav="home" data-i18n="nav.home">Home</a></li>
+                    <li><a href="/sobre" class="nav-link" data-nav="sobre" data-i18n="nav.about">Sobre</a></li>
+                    <li><a href="/habilidades" class="nav-link" data-nav="habilidades" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="/projetos" class="nav-link" data-nav="projetos" data-i18n="nav.projects">Projetos</a></li>
+                    <li><a href="/contato" class="nav-link active" data-nav="contato" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="lang-toggle-btn" id="lang-toggle" type="button" aria-label="Alternar idioma PT/EN" title="Switch Language (PT / EN)">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-toggle-label">EN</span>
+                </button>
+                <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/beatriz-tomei-rizzo/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu de Navegação">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Compact Page Hero -->
+        <section class="page-hero">
+            <div class="container reveal-on-scroll is-revealed">
+                <div class="page-breadcrumb">
+                    <a href="/" data-i18n="nav.home">Home</a>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <span data-i18n="nav.contact">Contato</span>
+                </div>
+                <span class="section-subtitle" data-i18n="contact.subtitle">Contato</span>
+                <h1 class="page-hero-title" data-i18n="contact.title">Vamos construir algo juntos?</h1>
+                <p class="page-hero-desc" data-i18n="contact.pageDesc">
+                    Envie uma mensagem pelo formulário ou pelos canais diretos abaixo. Retorno rapidamente para conversarmos sobre seu projeto ou oportunidade.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container reveal-on-scroll is-revealed">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 data-i18n="contact.heading">Tem uma oportunidade ou projeto Full Stack?</h2>
+                        <p class="contact-text" data-i18n="contact.desc">Estou disponível para oportunidades e projetos como Desenvolvedora Full Stack — atuando no desenvolvimento de sites modernos, aplicações web ponta a ponta (React, TypeScript, Go, C#/.NET, Python, Deno, PostgreSQL e Supabase), integrações com marketplaces, APIs e sistemas corporativos.</p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-detail-text">
+                                    <span>E-mail</span>
+                                    <a href="mailto:beatriztrizzo@gmail.com">beatriztrizzo@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-detail-text">
+                                    <span data-i18n="contact.locationLabel">Localização</span>
+                                    <strong data-i18n="contact.locationValue">São João da Boa Vista, SP (Remoto / Híbrido / Internacional)</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social-icons">
+                            <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/beatriz-tomei-rizzo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name" data-i18n="contact.formName">Nome Completo</label>
+                                <input type="text" id="name" name="name" placeholder="Ex: Maria Silva" data-i18n-placeholder="contact.formNamePh" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-i18n="contact.formEmail">Seu E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="Ex: maria@email.com" data-i18n-placeholder="contact.formEmailPh" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" data-i18n="contact.formSubject">Tipo de Contato</label>
+                                <select id="subject" name="subject" required style="width: 100%; padding: 12px; background: rgba(15,23,42,0.7); border: 1px solid var(--border-color); color: var(--text-primary); border-radius: var(--border-radius-sm);">
+                                    <option value="" disabled selected data-i18n="contact.optDefault">Selecione um assunto...</option>
+                                    <option value="Oportunidade Full Stack" data-i18n="contact.opt1">Oportunidade Full Stack</option>
+                                    <option value="Desenvolvimento de Site / Landing Page" data-i18n="contact.optSite">Desenvolvimento de Site / Landing Page</option>
+                                    <option value="Desenvolvimento de Sistema Web / SaaS" data-i18n="contact.opt2">Desenvolvimento de Sistema Web / SaaS</option>
+                                    <option value="Desenvolvimento Front-end (React / TypeScript)" data-i18n="contact.opt3">Desenvolvimento Front-end (React / TypeScript)</option>
+                                    <option value="Desenvolvimento Back-end (Go / .NET / Python)" data-i18n="contact.opt4">Desenvolvimento Back-end (Go / .NET / Python)</option>
+                                    <option value="Integração de APIs & Marketplaces" data-i18n="contact.opt5">Integração de APIs &amp; Marketplaces</option>
+                                    <option value="Automação & Conciliação de Dados" data-i18n="contact.opt6">Automação &amp; Conciliação de Dados</option>
+                                    <option value="Outro" data-i18n="contact.opt7">Outro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-i18n="contact.formMessage">Mensagem</label>
+                                <textarea id="message" name="message" placeholder="Escreva sua mensagem aqui..." data-i18n-placeholder="contact.formMessagePh" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span data-i18n="contact.formSubmit">Enviar Mensagem</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="/" class="logo"><span class="logo-bracket">&lt;</span>BTR<span class="logo-bracket">/&gt;</span></a>
+                    <p data-i18n="footer.role">Desenvolvedora Full Stack</p>
+                </div>
+                <nav class="footer-nav" aria-label="Navegação do rodapé">
+                    <a href="/" data-i18n="nav.home">Home</a>
+                    <a href="/sobre" data-i18n="nav.about">Sobre</a>
+                    <a href="/habilidades" data-i18n="nav.skills">Habilidades</a>
+                    <a href="/projetos" data-i18n="nav.projects">Projetos</a>
+                    <a href="/contato" data-i18n="nav.contact">Contato</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/beatriz-tomei-rizzo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:beatriztrizzo@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Beatriz Tomei Rizzo. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

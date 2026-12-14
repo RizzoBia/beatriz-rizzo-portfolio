@@ -34,6 +34,7 @@ export const PROJECTS_DATA = {
         learnings: "Aprofundamento em arquiteturas orientadas a dados para e-commerce, integrações resilientes de APIs e UX focada em tomada de decisão rápida.",
         screenshots: [],
         demoUrl: "https://beatriz-rizzo.vercel.app/dedoduro",
+        siteType: "demo",
         repoUrl: "",
         isPrivate: false,
         confidentialityNotice: "Demonstração interativa com catálogo, lojas e métricas 100% fictícios para preservação de confidencialidade."
@@ -72,6 +73,7 @@ export const PROJECTS_DATA = {
         learnings: "Domínio de regras fiscais municipais (NFSe), modernização segura de sistemas legados em .NET e governança completa de dados corporativos.",
         screenshots: [],
         demoUrl: "https://beatriz-rizzo.vercel.app/civictax",
+        siteType: "demo",
         repoUrl: "",
         isPrivate: true,
         confidentialityNotice: "Demonstração white-label com municípios, empresas, CNPJs e valores 100% fictícios para preservação de dados corporativos."
@@ -110,9 +112,50 @@ export const PROJECTS_DATA = {
         learnings: "Design de interfaces analíticas de alta densidade informacional com foco em clareza visual, responsividade e acessibilidade.",
         screenshots: [],
         demoUrl: "https://beatriz-rizzo.vercel.app/health",
+        siteType: "demo",
         repoUrl: "",
         isPrivate: false,
         confidentialityNotice: "Aplicação demonstrativa com unidades hospitalares, pacientes anonimizados e convênios 100% fictícios."
+    },
+    p4: {
+        id: "p4",
+        title: "Latidos e Miados – Site Institucional, Clínica Veterinária & Pet Shop",
+        category: "Website Institucional & Conversão Local",
+        filterCategories: ["frontend"],
+        image: "assets/img/project4.png",
+        fallbackImage: "https://images.unsplash.com/photo-1583511655857-d19b40a7a544?q=80&w=600&auto=format&fit=crop",
+        resume: "Site institucional responsivo em produção para clínica veterinária, banho & tosa e pet shop com duas unidades em São João da Boa Vista (SP), focado em performance, clareza e agendamento direto via WhatsApp.",
+        overview: "Projeto real em produção desenvolvido para a Latidos e Miados — clínica veterinária, centro de estética pet (banho e tosa) e pet shop completo com duas unidades físicas em São João da Boa Vista - SP. O site foi projetado com foco em carregamento instantâneo, identidade acolhedora e conversão direta para agendamentos e dúvidas pelo WhatsApp.",
+        context: "O negócio precisava de uma presença digital moderna e confiável que reunisse clínica veterinária, banho & tosa, vitrine de produtos e informações claras das duas unidades físicas sem fricção para clientes no celular.",
+        problem: "Clientes locais tinham dificuldade para encontrar horários, endereços das duas unidades, serviços disponíveis e o canal direto de agendamento, dependendo apenas de redes sociais dispersas.",
+        solution: "Desenvolvimento de um site leve e responsivo em HTML5 semântico, CSS3 moderno e JavaScript puro — com alternador automático das fachadas das duas unidades no hero, abas interativas por categoria do pet shop (Cães, Gatos e Farmácia), apresentação da veterinária responsável, detalhamento dos serviços de banho e tosa e CTAs estratégicos integrados ao WhatsApp e Google Maps.",
+        role: "Design de interface (UI/UX), desenvolvimento Front-end completo (HTML5, CSS3, JavaScript), otimização de performance, responsividade mobile-first e publicação em domínio próprio.",
+        architecture: [
+            "Layout Responsivo Mobile-First (HTML5 Semântico & CSS3)",
+            "Interatividade Leve em JavaScript Puro (Carrossel de Unidades & Abas do Pet Shop)",
+            "Fluxo de Conversão Local (Links Pré-preenchidos para WhatsApp & Ligação Direta)",
+            "Integração de Rotas para as 2 Unidades via Google Maps & SEO Local"
+        ],
+        dataFlow: [],
+        tech: ["HTML5", "CSS3", "JavaScript", "UI/UX Design", "Responsive Design", "SEO Local", "WhatsApp CTA"],
+        challenges: "Equilibrar uma grande variedade de informações (clínica, 8 tipos de serviços de banho e tosa, vitrine do pet shop e duas unidades físicas) mantendo leitura leve, visual amigável e excelente desempenho em conexões móveis.",
+        decisions: [
+            "Desenvolvimento sem frameworks pesados para garantir carregamento instantâneo e alta pontuação de performance.",
+            "Uso de abas interativas no pet shop e alternador visual das duas unidades para organizar o conteúdo sem poluir a tela.",
+            "Pontos de conversão diretos com mensagens pré-preenchidas no WhatsApp em cada seção-chave."
+        ],
+        results: [
+            "Site institucional no ar em domínio próprio (latidosemiadossjbv.com.br) atendendo clientes das duas unidades.",
+            "Navegação direta para agendamento de consultas, banho & tosa e dúvidas sobre produtos via WhatsApp.",
+            "Experiência rápida e responsiva adaptada para acessos mobile e buscas locais no Google."
+        ],
+        learnings: "Criação de websites comerciais voltados à conversão real de negócios locais, unindo identidade visual afetiva, arquitetura de informação clara e foco em performance.",
+        screenshots: [],
+        demoUrl: "https://www.latidosemiadossjbv.com.br",
+        siteType: "client",
+        repoUrl: "",
+        isPrivate: false,
+        confidentialityNotice: ""
     }
 };
 
@@ -204,5 +247,36 @@ export const PROJECTS_DATA_EN = {
         ],
         learnings: "Designing information-dense operational dashboards with clean visual hierarchy and mobile responsiveness.",
         confidentialityNotice: "Demonstration app with 100% fictional hospital units, anonymized patients, and fictional insurers."
+    },
+    p4: {
+        ...PROJECTS_DATA.p4,
+        title: "Latidos e Miados – Veterinary Clinic & Pet Shop Website",
+        category: "Client Website & Local Conversion",
+        resume: "Live responsive business website built for a veterinary clinic, grooming studio, and two-location pet shop in São Paulo, focused on fast performance, clarity, and direct WhatsApp booking.",
+        overview: "Production client website created for Latidos e Miados — a veterinary clinic, pet grooming studio, and full pet shop with two physical locations in São João da Boa Vista, SP. Designed for instant loading, approachable branding, and frictionless booking and product inquiries via WhatsApp.",
+        context: "A growing local pet care brand needed a trustworthy, mobile-first digital presence bringing together clinical services, grooming, retail product categories, and details for two store locations.",
+        problem: "Local pet owners struggled to quickly find opening hours, addresses for both branches, service lists, and direct booking links across fragmented social media pages.",
+        solution: "Built a lightweight, responsive website using semantic HTML5, modern CSS3, and vanilla JavaScript — featuring a dual-location storefront switcher in the hero, interactive pet shop category tabs (Dogs, Cats, Pharmacy), veterinarian profile, grooming breakdown, and strategic WhatsApp & Google Maps CTAs.",
+        role: "End-to-end UI/UX design, responsive Front-End development (HTML5, CSS3, JavaScript), mobile-first performance optimization, and custom domain deployment.",
+        architecture: [
+            "Mobile-First Responsive Layout (Semantic HTML5 & CSS3)",
+            "Lightweight Vanilla JS Interactivity (Location Switcher & Product Tabs)",
+            "Local Conversion Flows (Pre-filled WhatsApp Booking & One-Tap Call)",
+            "Two-Branch Google Maps Routing & Local SEO"
+        ],
+        tech: ["HTML5", "CSS3", "JavaScript", "UI/UX Design", "Responsive Design", "Local SEO", "WhatsApp CTA"],
+        challenges: "Presenting a wide range of offerings (vet clinic, 8 grooming services, pet shop categories, and two branches) while keeping the layout clean, warm, and fast on mobile connections.",
+        decisions: [
+            "Zero-bloat static architecture for near-instant load times and effortless maintenance.",
+            "Interactive category tabs and a hero branch switcher to keep dense business info easy to scan.",
+            "Context-aware WhatsApp booking CTAs placed at every key decision point."
+        ],
+        results: [
+            "Live production website on a custom domain (latidosemiadossjbv.com.br) serving both store locations.",
+            "Streamlined customer journey for vet appointments, grooming bookings, and product inquiries.",
+            "Fast, mobile-friendly experience tailored for local Google search visitors."
+        ],
+        learnings: "Crafting conversion-focused websites for real local businesses by combining brand warmth, clear information hierarchy, and lightweight front-end engineering.",
+        confidentialityNotice: ""
     }
 };

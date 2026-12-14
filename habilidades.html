@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Habilidades técnicas e processo de desenvolvimento Full Stack de Beatriz Tomei Rizzo — React, TypeScript, Go, C#/.NET, Python, PostgreSQL e Supabase.">
+
+    <title>Habilidades | Beatriz Tomei Rizzo</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="habilidades">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <span class="logo-bracket">&lt;</span>BTR<span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="/" class="nav-link" data-nav="home" data-i18n="nav.home">Home</a></li>
+                    <li><a href="/sobre" class="nav-link" data-nav="sobre" data-i18n="nav.about">Sobre</a></li>
+                    <li><a href="/habilidades" class="nav-link active" data-nav="habilidades" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="/projetos" class="nav-link" data-nav="projetos" data-i18n="nav.projects">Projetos</a></li>
+                    <li><a href="/contato" class="nav-link" data-nav="contato" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="lang-toggle-btn" id="lang-toggle" type="button" aria-label="Alternar idioma PT/EN" title="Switch Language (PT / EN)">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-toggle-label">EN</span>
+                </button>
+                <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/beatriz-tomei-rizzo/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu de Navegação">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Compact Page Hero -->
+        <section class="page-hero">
+            <div class="container reveal-on-scroll is-revealed">
+                <div class="page-breadcrumb">
+                    <a href="/" data-i18n="nav.home">Home</a>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <span data-i18n="nav.skills">Habilidades</span>
+                </div>
+                <span class="section-subtitle" data-i18n="skills.subtitle">Stack Tecnológica</span>
+                <h1 class="page-hero-title" data-i18n="skills.title">Minhas Especialidades Full Stack</h1>
+                <p class="page-hero-desc" data-i18n="skills.pageDesc">
+                    Tecnologias que utilizo no dia a dia para criar interfaces modernas, APIs robustas, bancos de dados confiáveis e automações analíticas.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Grid -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="container reveal-on-scroll is-revealed">
+                <div class="skills-grid" id="skills-container"></div>
+            </div>
+        </section>
+
+        <!-- Process / Workflow Section -->
+        <section class="workflow-section section-padding" id="workflow">
+            <div class="container reveal-on-scroll">
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="workflow.subtitle">Meu Processo</span>
+                    <h2 class="section-title" data-i18n="workflow.title">Como construo soluções Full Stack</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="workflow-steps">
+                    <div class="workflow-step">
+                        <div class="step-icon"><i class="fa-regular fa-comments"></i></div>
+                        <div class="step-content">
+                            <h3 data-i18n="workflow.s1Title">1. Produto &amp; Regras de Negócio</h3>
+                            <p data-i18n="workflow.s1Desc">Entendimento profundo dos fluxos operacionais, comerciais e fiscais para desenhar soluções alinhadas ao negócio.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-connector"></div>
+
+                    <div class="workflow-step">
+                        <div class="step-icon"><i class="fa-solid fa-server"></i></div>
+                        <div class="step-content">
+                            <h3 data-i18n="workflow.s2Title">2. Back-end, APIs &amp; Banco</h3>
+                            <p data-i18n="workflow.s2Desc">Desenvolvimento de serviços escaláveis (Go, .NET, Python, Deno) e modelagem segura em PostgreSQL, Supabase e SQL Server.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-connector"></div>
+
+                    <div class="workflow-step">
+                        <div class="step-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="step-content">
+                            <h3 data-i18n="workflow.s3Title">3. Front-end &amp; Integrações</h3>
+                            <p data-i18n="workflow.s3Desc">Criação de interfaces ágeis com React, TypeScript e Vite conectadas a APIs próprias e ecossistemas como Mercado Livre, TikTok e Amazon.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-connector"></div>
+
+                    <div class="workflow-step">
+                        <div class="step-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="step-content">
+                            <h3 data-i18n="workflow.s4Title">4. Performance &amp; Confiabilidade</h3>
+                            <p data-i18n="workflow.s4Desc">Automação de processos, conciliação financeira/operacional, refatoração contínua, segurança e entrega em produção.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next Page CTA -->
+        <section class="page-cta-section">
+            <div class="container">
+                <div class="page-cta-box reveal-on-scroll">
+                    <div>
+                        <span class="section-subtitle" data-i18n="cta.nextStep">Próximo Passo</span>
+                        <h2 data-i18n="skills.ctaTitle">Veja essa stack aplicada em projetos reais e demos interativas</h2>
+                    </div>
+                    <div class="page-cta-actions">
+                        <a href="/projetos" class="btn btn-primary"><span data-i18n="hero.ctaProjects">Ver Projetos</span> <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="/contato" class="btn btn-secondary" data-i18n="hero.ctaContact">Entrar em contato</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="/" class="logo"><span class="logo-bracket">&lt;</span>BTR<span class="logo-bracket">/&gt;</span></a>
+                    <p data-i18n="footer.role">Desenvolvedora Full Stack</p>
+                </div>
+                <nav class="footer-nav" aria-label="Navegação do rodapé">
+                    <a href="/" data-i18n="nav.home">Home</a>
+                    <a href="/sobre" data-i18n="nav.about">Sobre</a>
+                    <a href="/habilidades" data-i18n="nav.skills">Habilidades</a>
+                    <a href="/projetos" data-i18n="nav.projects">Projetos</a>
+                    <a href="/contato" data-i18n="nav.contact">Contato</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="https://github.com/RizzoBia" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/beatriz-tomei-rizzo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:beatriztrizzo@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Beatriz Tomei Rizzo. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
